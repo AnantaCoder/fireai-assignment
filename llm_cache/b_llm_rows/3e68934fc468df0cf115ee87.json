@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.12,
+ "input_tokens": 4879,
+ "output_tokens": 5,
+ "prompt_sha": "3e68934fc468df0cf115ee87",
+ "text": "{\"flags\": []}"
+}

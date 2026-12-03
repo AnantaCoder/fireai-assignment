@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 0.809,
+ "input_tokens": 438,
+ "output_tokens": 96,
+ "prompt_sha": "41213ec7f28aafcd1a51d2c5",
+ "text": "[\n  {\n    \"row\": 25,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 353,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 2009,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  }\n]"
+}

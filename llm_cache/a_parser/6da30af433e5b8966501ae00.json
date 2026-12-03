@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.252,
+ "input_tokens": 752,
+ "output_tokens": 209,
+ "prompt_sha": "6da30af433e5b8966501ae00",
+ "text": "{\"fy\": null, \"age\": 27, \"age_category\": null, \"salary\": {\"amount\": 70000, \"per\": \"month\", \"kind\": \"in_hand\"}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": null, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": null, \"sec80d_parents\": null, \"parents_senior\": null, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [], \"contradictions\": [], \"llm_question\": \"Which financial year (FY 2024-25 or FY 2025-26) would you like to calculate the tax for, and which tax regime (Old or New) do you want to use?\"}"
+}

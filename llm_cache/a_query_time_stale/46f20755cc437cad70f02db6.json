@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.303,
+ "input_tokens": 2557,
+ "output_tokens": 705,
+ "prompt_sha": "46f20755cc437cad70f02db6",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 810000,\n  \"total_tax\": 77220,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Health Insurance Deduction (Sec 80D)\",\n    \"amount\": -40000,\n    \"clause\": \"[S80D]\"\n   },\n   {\n    \"label\": \"Total Income (Rounded)\",\n    \"amount\": 810000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 74250,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 2970,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable (Rounded)\",\n    \"amount\": 77220,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 825000,\n  \"total_tax\": 36400,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income (Rounded)\",\n    \"amount\": 825000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 35000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 1400,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable (Rounded)\",\n    \"amount\": 36400,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a lower tax liability (Rs 36,400) compared to the old regime (Rs 77,220) mainly due to the higher standard deduction (Rs 75,000) and favorable slab rates, despite the disallowance of Sec 80D deductions.\"\n}"
+}

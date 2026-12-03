@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.409,
+ "input_tokens": 2582,
+ "output_tokens": 700,
+ "prompt_sha": "6d323ded0dd9d5daaa304043",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 815000,\n  \"total_tax\": 77220,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Deduction under Section 80D\",\n    \"amount\": -35000,\n    \"clause\": \"[S80D]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 815000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on slab\",\n    \"amount\": 74250,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 2970,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 77220,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 825000,\n  \"total_tax\": 37700,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 825000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on slab\",\n    \"amount\": 36250,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 1450,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 37700,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a lower tax liability (Rs 37,700) compared to the old regime (Rs 77,220) due to a higher standard deduction (Rs 75,000) and more favorable tax slabs, despite the disallowance of Chapter VI-A deductions under the new regime.\"\n}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.121,
+ "input_tokens": 754,
+ "output_tokens": 254,
+ "prompt_sha": "8a4afe0aaac99c2cd23a52df",
+ "text": "{\n  \"fy\": null,\n  \"age\": 45,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": null,\n    \"per\": null,\n    \"kind\": null\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": {\n    \"amount\": 20000,\n    \"per\": \"month\"\n  },\n  \"cities\": [\n    \"Kolkata\"\n  ],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": \"What is your annual salary and do you have any deductions like 80C or home loan interest?\"\n}"
+}

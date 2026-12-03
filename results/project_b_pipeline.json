@@ -1,0 +1,158 @@
+{
+ "no_llm": {
+  "per_problem": {
+   "a": {
+    "caught": 3,
+    "total": 3
+   },
+   "b": {
+    "caught": 3,
+    "total": 3
+   },
+   "c": {
+    "caught": 3610,
+    "total": 3610
+   },
+   "d": {
+    "caught": 120,
+    "total": 120
+   },
+   "e": {
+    "caught": 120,
+    "total": 120
+   },
+   "f": {
+    "caught": 118,
+    "total": 120
+   },
+   "g": {
+    "caught": 3,
+    "total": 3
+   },
+   "h": {
+    "caught": 120,
+    "total": 120
+   },
+   "i": {
+    "caught": 120,
+    "total": 120
+   },
+   "j": {
+    "caught": 114,
+    "total": 120
+   },
+   "k": {
+    "caught": 119,
+    "total": 120
+   },
+   "l": {
+    "caught": 120,
+    "total": 120
+   }
+  },
+  "clean_alerts": {
+   "a": 0,
+   "b": 0,
+   "c": 0,
+   "d": 0,
+   "e": 0,
+   "f": 3,
+   "g": 0,
+   "h": 0,
+   "i": 0,
+   "j": 31,
+   "k": 3,
+   "l": 4
+  },
+  "clean_rows": 6000,
+  "totals": {
+   "cpu_s": 20.118925999995554,
+   "llm_usd": 0.0,
+   "llm_rows": 0,
+   "rows": 78240,
+   "llm_latency_s": 0.0,
+   "llm_calls": 0,
+   "cpu_per_m": 0.003571440794704959,
+   "llm_per_m": 0.0,
+   "cpu_rows_s": 3888.875579144597
+  }
+ },
+ "with_llm": {
+  "per_problem": {
+   "a": {
+    "caught": 3,
+    "total": 3
+   },
+   "b": {
+    "caught": 3,
+    "total": 3
+   },
+   "c": {
+    "caught": 3610,
+    "total": 3610
+   },
+   "d": {
+    "caught": 120,
+    "total": 120
+   },
+   "e": {
+    "caught": 120,
+    "total": 120
+   },
+   "f": {
+    "caught": 118,
+    "total": 120
+   },
+   "g": {
+    "caught": 3,
+    "total": 3
+   },
+   "h": {
+    "caught": 120,
+    "total": 120
+   },
+   "i": {
+    "caught": 120,
+    "total": 120
+   },
+   "j": {
+    "caught": 114,
+    "total": 120
+   },
+   "k": {
+    "caught": 119,
+    "total": 120
+   },
+   "l": {
+    "caught": 102,
+    "total": 120
+   }
+  },
+  "clean_alerts": {
+   "a": 0,
+   "b": 0,
+   "c": 0,
+   "d": 0,
+   "e": 0,
+   "f": 3,
+   "g": 0,
+   "h": 0,
+   "i": 0,
+   "j": 31,
+   "k": 3,
+   "l": 0
+  },
+  "clean_rows": 6000,
+  "totals": {
+   "cpu_s": 10.536495600001217,
+   "llm_usd": 0.021024899999999996,
+   "llm_rows": 164,
+   "rows": 78240,
+   "llm_latency_s": 32.413999999999994,
+   "llm_calls": 28,
+   "cpu_per_m": 0.0018704015422633382,
+   "llm_per_m": 0.2687231595092024,
+   "cpu_rows_s": 7425.618817701681
+  }
+ }
+}

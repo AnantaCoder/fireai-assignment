@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.599,
+ "input_tokens": 2569,
+ "output_tokens": 721,
+ "prompt_sha": "d52b5aaf2b7ebf0744894bae",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1175780,\n  \"total_tax\": 178550,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1442000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Less: HRA Exemption\",\n    \"amount\": -216300,\n    \"clause\": \"[S10-13A]\"\n   },\n   {\n    \"label\": \"Less: Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1175780,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slabs\",\n    \"amount\": 169734,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Add: Health and Education Cess (4%)\",\n    \"amount\": 6789.36,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 178550,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1367000,\n  \"total_tax\": 128960,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1442000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Less: Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1367000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slabs\",\n    \"amount\": 124000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Add: Health and Education Cess (4%)\",\n    \"amount\": 4960,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 128960,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new tax regime results in a lower tax liability (Rs 128,960) compared to the old regime (Rs 178,550) due to a higher standard deduction (Rs 75,000) and favorable tax slabs, despite the taxpayer being a super senior citizen.\"\n}"
+}

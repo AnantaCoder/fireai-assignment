@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.289,
+ "input_tokens": 703,
+ "output_tokens": 426,
+ "prompt_sha": "550d1d38a0b2971b959f32fa",
+ "text": "{\n  \"results\": [\n    {\n      \"row\": 107,\n      \"personal_data\": true,\n      \"evidence\": \"Carlos Kim\"\n    },\n    {\n      \"row\": 146,\n      \"personal_data\": true,\n      \"evidence\": \"Grace Gonzalez\"\n    },\n    {\n      \"row\": 164,\n      \"personal_data\": true,\n      \"evidence\": \"Grace Gonzalez\"\n    },\n    {\n      \"row\": 342,\n      \"personal_data\": true,\n      \"evidence\": \"Aisha Gonzalez\"\n    },\n    {\n      \"row\": 370,\n      \"personal_data\": true,\n      \"evidence\": \"Maria Cohen\"\n    },\n    {\n      \"row\": 436,\n      \"personal_data\": true,\n      \"evidence\": \"Olga Cohen\"\n    },\n    {\n      \"row\": 950,\n      \"personal_data\": true,\n      \"evidence\": \"Carlos Smith\"\n    },\n    {\n      \"row\": 976,\n      \"personal_data\": true,\n      \"evidence\": \"John Khan\"\n    },\n    {\n      \"row\": 993,\n      \"personal_data\": true,\n      \"evidence\": \"Fatima Gonzalez\"\n    },\n    {\n      \"row\": 1146,\n      \"personal_data\": true,\n      \"evidence\": \"Grace Rodriguez\"\n    },\n    {\n      \"row\": 1453,\n      \"personal_data\": true,\n      \"evidence\": \"Wei Smith\"\n    },\n    {\n      \"row\": 1921,\n      \"personal_data\": true,\n      \"evidence\": \"Luis Khan\"\n    }\n  ]\n}"
+}

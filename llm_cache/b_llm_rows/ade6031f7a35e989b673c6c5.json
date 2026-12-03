@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.257,
+ "input_tokens": 4729,
+ "output_tokens": 104,
+ "prompt_sha": "ade6031f7a35e989b673c6c5",
+ "text": "[\n  {\n    \"row\": 224,\n    \"problems\": [\n      \"k\"\n    ],\n    \"reason\": \"resolution_description indicates the condition was fixed, but status is Open\"\n  },\n  {\n    \"row\": 308,\n    \"problems\": [\n      \"k\"\n    ],\n    \"reason\": \"resolution_description says the problem was repaired, but status is In Progress\"\n  }\n]"
+}

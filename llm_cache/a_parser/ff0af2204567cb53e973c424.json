@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 0.944,
+ "input_tokens": 757,
+ "output_tokens": 200,
+ "prompt_sha": "ff0af2204567cb53e973c424",
+ "text": "{\"fy\": null, \"age\": 40, \"age_category\": \"below_60\", \"salary\": {\"amount\": 2000000, \"per\": \"year\", \"kind\": \"unspecified\"}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": null, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": null, \"sec80d_parents\": null, \"parents_senior\": null, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [\"capital_gains\"], \"contradictions\": [], \"llm_question\": \"Which financial year (FY 2024-25 or FY 2025-26) are you filing for?\"}"
+}

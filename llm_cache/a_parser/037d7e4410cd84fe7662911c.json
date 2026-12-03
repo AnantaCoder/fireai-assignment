@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 2,
+ "latency_s": 1.235,
+ "input_tokens": 765,
+ "output_tokens": 244,
+ "prompt_sha": "037d7e4410cd84fe7662911c",
+ "text": "{\n  \"fy\": null,\n  \"age\": 28,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 2400000,\n    \"per\": \"year\",\n    \"kind\": \"gross\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": {\n    \"amount\": 0,\n    \"per\": \"month\"\n  },\n  \"cities\": [\n    \"Bangalore\"\n  ],\n  \"sec80c\": 150000,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": null\n}"
+}

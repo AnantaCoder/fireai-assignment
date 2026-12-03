@@ -1,0 +1,203 @@
+
+======================================================================
+1. Unit tests (tax engine + oracle + hand-worked cases + FY 2025-26; detectors + injector)
+======================================================================
+........................................................................ [  9%]
+........................................................................ [ 19%]
+..................................................................sF.... [ 28%]
+........................................................................ [ 38%]
+........................................................................ [ 48%]
+........................................................................ [ 57%]
+........................................................................ [ 67%]
+........................................................................ [ 76%]
+........................................................................ [ 86%]
+........................................................................ [ 96%]
+..............................                                           [100%]
+================================== FAILURES ===================================
+__________________________ test_at_least_30_checked ___________________________
+
+    def test_at_least_30_checked():
+>       assert len(FILLED) >= 30, f"only {len(FILLED)} rows verified on the official calculator so far"
+E       AssertionError: only 0 rows verified on the official calculator so far
+E       assert 0 >= 30
+E        +  where 0 = len([])
+
+project_a\tests\test_official_checks.py:18: AssertionError
+=========================== short test summary info ===========================
+FAILED project_a/tests/test_official_checks.py::test_at_least_30_checked - As...
+1 failed, 748 passed, 1 skipped in 7.06s
+
+======================================================================
+2. Project A: three implementations x two financial years + parser
+======================================================================
+**FY 2024-25**
+
+| Implementation | Rupee-exact | Deterministic (10 runs) | Latency p50 / p95 | Cost per 1,000 requests* | Every line cites a clause / lines reconcile to the tax |
+|---|---|---|---|---|---|
+| (a) Hand-coded rules | 246/246 (100.0%) | yes (3 inputs x 10: 1 distinct answer each) | 0.35 ms / 0.72 ms | ~$0 (CPU only) | 100.0% / 100.0% |
+| (b) LLM at query time | 10/40 (25.0%) | 2024-25-077: 9 distinct / 10 runs (0 correct); 2024-25-089: 7 distinct / 10 runs (0 correct); 2024-25-110: 7 distinct / 10 runs (0 correct) | 2.5 s / 3.1 s | $2.78 | 95.0% / 30.0% |
+| (c) LLM-compiled, raw (before review) | 183/246 (74.4%) | yes (3 inputs x 10) | 0.05 ms / 0.08 ms | ~$0 at runtime (one-time compile) | 100.0% / 13.0% |
+| (c) LLM-compiled, after review | 246/246 (100.0%) | yes (3 inputs x 10) | 0.06 ms / 0.09 ms | ~$0 at runtime (one-time compile) | 100.0% / 13.0% |
+
+**FY 2025-26**
+
+| Implementation | Rupee-exact | Deterministic (10 runs) | Latency p50 / p95 | Cost per 1,000 requests* | Every line cites a clause / lines reconcile to the tax |
+|---|---|---|---|---|---|
+| (a) Hand-coded rules | 210/210 (100.0%) | yes (3 inputs x 10: 1 distinct answer each) | 0.24 ms / 0.42 ms | ~$0 (CPU only) | 100.0% / 100.0% |
+| (b) LLM at query time | 11/40 (27.5%) | 2025-26-081: 8 distinct / 10 runs (0 correct); 2025-26-093: 7 distinct / 10 runs (0 correct); 2025-26-114: 10 distinct / 10 runs (0 correct) | 2.4 s / 2.9 s | $2.66 | 97.5% / 30.0% |
+| (c) LLM-compiled, raw (before review) | 208/210 (99.0%) | yes (3 inputs x 10) | 0.04 ms / 0.09 ms | ~$0 at runtime (one-time compile) | 100.0% / 10.5% |
+| (c) LLM-compiled, after review | 210/210 (100.0%) | yes (3 inputs x 10) | 0.05 ms / 0.08 ms | ~$0 at runtime (one-time compile) | 100.0% / 10.5% |
+
+**Task 5 silent-failure probe** — (b) asked FY 2025-26 questions with the *old* FY 2024-25 rule text (i.e. someone forgot to update it): 5/20 correct, 15 wrong answers returned with no error.
+
+| Parser variant | Correct action (compute / clarify / out-of-scope) | Fully correct (fields or right question) | Guessed instead of asking |
+|---|---|---|---|
+| regex + rules | 35/50 | 18/50 | 4 |
+| LLM only | 46/50 | 40/50 | 3 |
+| LLM extract + rules decide (hybrid) | 46/50 | 46/50 | 3 |
+
+LLM extraction: p50 latency 1.0 s, $0.78 per 1,000 descriptions (list price). Determinism of final outcome over 10 runs: d01: 1 distinct / 10; d02: 1 distinct / 10; d03: 1 distinct / 10.
+
+======================================================================
+3. Project B: profile of the real 2023 data
+======================================================================
+**Full year 2023 (server-side counts over all rows):**
+
+| Issue | Rows | Share |
+|---|---|---|
+| total rows | 3,224,723 |  |
+| closed_date before created_date | 4,313 | 0.13% |
+| closed_date equals created_date (zero duration) | 62,611 | 1.94% |
+| closed_date missing | 61,845 | 1.92% |
+| status Closed but no closed_date | 20,251 | 0.63% |
+| closed_date set but status not Closed | 6,875 | 0.21% |
+| closed_date after 2024-12-31 | 26,986 | 0.84% |
+| incident_zip missing | 38,520 | 1.19% |
+| latitude/longitude missing | 48,579 | 1.51% |
+| borough Unspecified | 5,994 | 0.19% |
+| created exactly at midnight (time lost) | 2,439 | 0.08% |
+
+**Sample (219,000 rows, one random block per day):**
+
+| Issue | Rows in sample | Share | Example unique_keys |
+|---|---|---|---|
+| closed_date before created_date | 327 | 0.15% | 56432915, 56432916, 56433013 |
+| zero-duration requests (closed == created) | 4,178 | 1.91% | 56414995, 56415067, 56415154 |
+| resolved after > 1 year | 3,531 | 1.61% | 56415073, 56415147, 56415175 |
+| ZIP not 5 digits (but present) | 0 | 0.00% |  |
+| ZIP missing | 2,701 | 1.23% | 56415008, 56415027, 56415061 |
+| ZIP prefix belongs to a different borough | 125 | 0.06% | 56464606, 56464617, 56482608 |
+| ZIP outside NYC prefixes | 16 | 0.01% | 56482573, 56581119, 56765889 |
+| borough 'Unspecified' | 584 | 0.27% | 56421509, 56421597, 56421679 |
+| coordinates missing | 3,197 | 1.46% | 56414988, 56415011, 56415021 |
+| coordinates outside NYC bounding box | 0 | 0.00% |  |
+| status Closed with no closed_date | 1,118 | 0.51% | 57953980, 57954004, 58017778 |
+| closed_date present but status not Closed | 452 | 0.21% | 56421800, 56432915, 56432916 |
+| open status but resolution text says work is done | 136 | 0.06% | 56458759, 56682160, 56707515 |
+| resolution_description missing on a Closed request | 919 | 0.42% | 56421744, 56421749, 56482575 |
+| descriptor missing | 2,428 | 1.11% | 56415082, 56415183, 56415656 |
+| phone/email pattern in resolution text (raw regex) | 6,800 | 3.11% | 56414973, 56415038, 56415090 |
+| possible personal data after allow-listing official contacts | 132 | 0.06% | 56433409, 56448666, 56448705 |
+| exact duplicate rows (all fields but unique_key) | 168 | 0.08% | 56487664, 56487783, 56541158 |
+| repeat reports: same agency/complaint/descriptor/address within 10 min | 2,587 | 1.18% | 56415034, 56415109, 56415369 |
+| city field disagrees with borough (Manhattan rows with city != NEW YORK) | 1,646 | 0.75% | 56414986, 56415080, 56415479 |
+| created_date exactly midnight (time component lost) | 153 | 0.07% | 56436349, 56458658, 56472896 |
+
+**Share of nulls by agency (sample)** — the 'null spike' baseline:
+
+| agency | incident_zip | latitude | descriptor | location_type | resolution_description |
+|---|---|---|---|---|---|
+| DCWP | 0% | 2% | 0% | 0% | 0% |
+| DEP | 0% | 1% | 0% | 97% | 3% |
+| DHS | 27% | 1% | 83% | 0% | 0% |
+| DOB | 0% | 0% | 0% | 100% | 0% |
+| DOE | 1% | 0% | 0% | 0% | 0% |
+| DOHMH | 0% | 0% | 0% | 0% | 4% |
+| DOT | 5% | 14% | 0% | 56% | 0% |
+| DPR | 0% | 0% | 0% | 0% | 1% |
+| DSNY | 2% | 3% | 0% | 1% | 2% |
+| EDC | 0% | 0% | 0% | 0% | 26% |
+| HPD | 0% | 0% | 0% | 0% | 1% |
+| NYPD | 1% | 1% | 0% | 0% | 0% |
+| OTI | 0% | 0% | 0% | 0% | 22% |
+| TLC | 2% | 2% | 0% | 11% | 5% |
+
+======================================================================
+4. Project B: 12 problem types x 3 detector families
+======================================================================
+10 test batches x 2,000 rows from Sep-Dec 2023, row-level corruption rate 2%. Statistical detectors learned from Jan-Aug 2023.
+
+| Problem | Family | Detection | False alarm (clean) | Cost / 1M rows | Throughput (rows/s) | Explains (0-3) |
+|---|---|---|---|---|---|---|
+| a. Renamed or dropped column | rule | 100.0% of batches | 0.0% | $0.0000 | 24,411,083 | 3.0 |
+| a. Renamed or dropped column | stat | 100.0% of batches | 0.0% | $0.0000 | 3,379,434 | 2.0 |
+| a. Renamed or dropped column | llm | 66.7% of batches | 0.0% | $0.82 | 1,440 | 3.0 |
+| b. Column type change | rule | 100.0% of batches | 0.0% | $0.0000 | 1,830,111 | 3.0 |
+| b. Column type change | stat | 100.0% of batches | 0.0% | $0.0006 | 21,999 | 3.0 |
+| b. Column type change | llm | 100.0% of batches | 0.0% | $0.84 | 1,361 | 3.0 |
+| c. Date format switch partway through batch | rule | 100.0% of rows | 0.0% | $0.0001 | 194,360 | 3.0 |
+| c. Date format switch partway through batch | stat | 100.0% of rows | 0.0% | $0.0003 | 40,698 | 3.0 |
+| c. Date format switch partway through batch | llm | 0.0% of rows | 0.0% | $78.61 | 18 | – |
+| d. Latitude and longitude swapped | rule | 100.0% of rows | 0.0% | $0.0000 | 627,982 | 3.0 |
+| d. Latitude and longitude swapped | stat | 100.0% of rows | 0.0% | $0.0001 | 154,243 | 3.0 |
+| d. Latitude and longitude swapped | llm | 100.0% of rows | 0.0% | $139.44 | 12 | 2.0 |
+| e. Exact duplicates | rule | 100.0% of rows | 0.0% | $0.0001 | 198,573 | 3.0 |
+| e. Exact duplicates | stat | 100.0% of rows | 0.0% | $0.0000 | 3,438,122 | 3.0 |
+| e. Exact duplicates | llm | 30.8% of rows | 0.0% | $102.55 | 15 | 2.0 |
+| f. Near-duplicates | rule | 96.0% of rows | 0.0% | $0.0010 | 14,181 | 3.0 |
+| f. Near-duplicates | stat | 59.5% of rows | 0.1% | $0.0014 | 9,734 | 3.0 |
+| f. Near-duplicates | llm | 20.0% of rows | 0.0% | $89.15 | 17 | 2.0 |
+| g. Null spike in one agency's records | rule | 100.0% of batches | 100.0% | $0.0001 | 234,645 | 3.0 |
+| g. Null spike in one agency's records | stat | 100.0% of batches | 0.0% | $0.0003 | 45,267 | 3.0 |
+| g. Null spike in one agency's records | llm | 100.0% of batches | 100.0% | $0.84 | 1,255 | 2.0 |
+| h. Closed date earlier than created date | rule | 100.0% of rows | 0.0% | $0.0000 | 737,034 | 3.0 |
+| h. Closed date earlier than created date | stat | 100.0% of rows | 1.1% | $0.0001 | 178,210 | 3.0 |
+| h. Closed date earlier than created date | llm | 85.0% of rows | 0.0% | $142.77 | 10 | 3.0 |
+| i. ZIP code inconsistent with borough | rule | 100.0% of rows | 0.0% | $0.0000 | 1,042,796 | 3.0 |
+| i. ZIP code inconsistent with borough | stat | 99.8% of rows | 0.0% | $0.0000 | 576,792 | 3.0 |
+| i. ZIP code inconsistent with borough | llm | 95.0% of rows | 0.0% | $138.55 | 10 | 3.0 |
+| j. Complaint Type inconsistent with Descriptor | rule | 98.2% of rows | 1.0% | $0.0000 | 561,795 | 3.0 |
+| j. Complaint Type inconsistent with Descriptor | stat | 96.5% of rows | 0.5% | $0.0014 | 10,058 | 3.0 |
+| j. Complaint Type inconsistent with Descriptor | llm | 45.0% of rows | 0.0% | $104.40 | 15 | 3.0 |
+| k. Resolution Description contradicting Status | rule | 60.2% of rows | 0.0% | $0.0001 | 128,377 | 3.0 |
+| k. Resolution Description contradicting Status | stat | 99.8% of rows | 0.0% | $0.0002 | 81,810 | 3.0 |
+| k. Resolution Description contradicting Status | llm | 10.0% of rows | 0.0% | $78.87 | 17 | 2.0 |
+| l. Personal data in free text | rule | 67.5% of rows | 0.1% | $0.0004 | 38,069 | 3.0 |
+| l. Personal data in free text | stat | 100.0% of rows | 0.0% | $0.0003 | 45,966 | 3.0 |
+| l. Personal data in free text | llm | 85.0% of rows | 0.0% | $140.35 | 11 | 2.0 |
+
+======================================================================
+5. Project B: hybrid pipeline end to end
+======================================================================
+3 clean test batches x 2,000 rows; each corrupted once per problem type (2% of rows), plus the clean batch.
+
+| Problem | Caught: rules + stats only | Caught: full hybrid (with LLM) | False alarms on clean rows: without LLM / with LLM |
+|---|---|---|---|
+| a. Renamed or dropped column | 3/3 (100%) | 3/3 (100%) | 0 / 0 (of 6,000) |
+| b. Column type change | 3/3 (100%) | 3/3 (100%) | 0 / 0 (of 6,000) |
+| c. Date format switch partway through batch | 3610/3610 (100%) | 3610/3610 (100%) | 0 / 0 (of 6,000) |
+| d. Latitude and longitude swapped | 120/120 (100%) | 120/120 (100%) | 0 / 0 (of 6,000) |
+| e. Exact duplicates | 120/120 (100%) | 120/120 (100%) | 0 / 0 (of 6,000) |
+| f. Near-duplicates | 118/120 (98%) | 118/120 (98%) | 3 / 3 (of 6,000) |
+| g. Null spike in one agency's records | 3/3 (100%) | 3/3 (100%) | 0 / 0 (of 6,000) |
+| h. Closed date earlier than created date | 120/120 (100%) | 120/120 (100%) | 0 / 0 (of 6,000) |
+| i. ZIP code inconsistent with borough | 120/120 (100%) | 120/120 (100%) | 0 / 0 (of 6,000) |
+| j. Complaint Type inconsistent with Descriptor | 114/120 (95%) | 114/120 (95%) | 31 / 31 (of 6,000) |
+| k. Resolution Description contradicting Status | 119/120 (99%) | 119/120 (99%) | 3 / 3 (of 6,000) |
+| l. Personal data in free text | 120/120 (100%) | 102/120 (85%) | 4 / 0 (of 6,000) |
+
+**Rules + stats only:** CPU $0.0036 + LLM $0.00 = **$0.00 per 1M rows**; LLM saw 0.00% of rows (0 calls, 0s); CPU throughput 3,889 rows/s on this laptop.
+
+**Full hybrid:** CPU $0.0019 + LLM $0.27 = **$0.27 per 1M rows**; LLM saw 0.21% of rows (28 calls, 32s); CPU throughput 7,426 rows/s on this laptop.
+
+**LLM on real flagged rows (Sep-Dec 2023, 73,200 rows):** cheap checks nominated 100 rows (88 regex, 12 name-like only); the LLM confirmed **0** as personal data and dismissed 100 (agency hotlines, state-agency numbers, boilerplate). Confirmed examples: none. Cost: 5 calls, $0.0099.
+
+======================================================================
+6. Paste tables into result documents
+======================================================================
+  RESULTS_A.md <- project_a_tables.md
+  RESULTS_B.md <- project_b_profile.md
+  RESULTS_B.md <- project_b_tables.md
+  RESULTS_B.md <- project_b_pipeline.md
+
+Done in 196s

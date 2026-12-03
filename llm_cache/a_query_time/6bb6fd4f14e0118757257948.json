@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.299,
+ "input_tokens": 2553,
+ "output_tokens": 696,
+ "prompt_sha": "6bb6fd4f14e0118757257948",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 325010,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 375010,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 325010,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 3751,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -3751,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 300010,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 375010,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 300010,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 1,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -1,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Both the old and new regimes result in a total tax liability of Rs 0 due to applicable rebates under Section 87A. The new regime is recommended as the default regime because it provides a higher standard deduction (Rs 75,000) and a wider zero-tax slab.\"\n}"
+}

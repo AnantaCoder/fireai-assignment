@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.128,
+ "input_tokens": 4556,
+ "output_tokens": 161,
+ "prompt_sha": "da203a1878f829b2764113f3",
+ "text": "[\n  {\n    \"row\": 1249,\n    \"problems\": [\n      \"e\"\n    ],\n    \"reason\": \"exact duplicate of row 36 with identical unique_key and all fields\"\n  },\n  {\n    \"row\": 1353,\n    \"problems\": [\n      \"e\"\n    ],\n    \"reason\": \"exact duplicate of row 66 with identical unique_key and all fields\"\n  },\n  {\n    \"row\": 263,\n    \"problems\": [\n      \"e\"\n    ],\n    \"reason\": \"exact duplicate of row 68 with identical unique_key and all fields\"\n  }\n]"
+}

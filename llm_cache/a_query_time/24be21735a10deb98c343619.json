@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 5,
+ "latency_s": 2.51,
+ "input_tokens": 2584,
+ "output_tokens": 708,
+ "prompt_sha": "24be21735a10deb98c343619",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1350001,\n  \"total_tax\": 226200,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Sec 80C Deduction\",\n    \"amount\": -149999,\n    \"clause\": \"[S80C]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1350001,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 217500,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 8700,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 226200,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1425000,\n  \"total_tax\": 135200,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1425000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 130000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 5200,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 135200,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new tax regime results in a lower total tax liability (Rs 135,200) compared to the old regime (Rs 226,200), primarily due to a higher standard deduction (Rs 75,000) and more favorable tax slabs under Section 115BAC.\"\n}"
+}

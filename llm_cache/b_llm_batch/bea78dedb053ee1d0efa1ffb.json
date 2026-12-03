@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.737,
+ "input_tokens": 3256,
+ "output_tokens": 416,
+ "prompt_sha": "bea78dedb053ee1d0efa1ffb",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"a\",\n      \"column\": \"latitude\",\n      \"reason\": \"The expected schema specifies 'latitude' but the batch columns contain 'lat' instead.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DEP has an unusually high share of nulls (90%) in the location_type column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOB has an unusually high share of nulls (98%) in the location_type column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOT has an unusually high share of nulls (60%) in the location_type column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"descriptor\",\n      \"reason\": \"DHS has an unusually high share of nulls (74%) in the descriptor column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"closed_date\",\n      \"reason\": \"EDC has an unusually high share of nulls (61%) in the closed_date column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"resolution_description\",\n      \"reason\": \"EDC has an unusually high share of nulls (61%) in the resolution_description column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"resolution_action_updated_date\",\n      \"reason\": \"EDC has an unusually high share of nulls (61%) in the resolution_action_updated_date column.\"\n    }\n  ]\n}"
+}

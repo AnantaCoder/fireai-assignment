@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.853,
+ "input_tokens": 3089,
+ "output_tokens": 441,
+ "prompt_sha": "fb8c65548ff6076cdf86f495",
+ "text": "{\"problems\": [{\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DOB has a 1.0 null rate for location_type\"}, {\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DEP has an unusually high null rate of 0.87 for location_type\"}, {\"type\": \"g\", \"column\": \"descriptor\", \"reason\": \"DHS has an unusually high null rate of 0.79 for descriptor\"}, {\"type\": \"g\", \"column\": \"closed_date\", \"reason\": \"EDC has an unusually high null rate of 0.54 for closed_date\"}, {\"type\": \"g\", \"column\": \"resolution_description\", \"reason\": \"EDC has an unusually high null rate of 0.54 for resolution_description\"}, {\"type\": \"g\", \"column\": \"resolution_action_updated_date\", \"reason\": \"EDC has an unusually high null rate of 0.54 for resolution_action_updated_date\"}, {\"type\": \"g\", \"column\": \"closed_date\", \"reason\": \"DHS has an unusually high null rate of 0.61 for closed_date\"}, {\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DOT has an unusually high null rate of 0.63 for location_type\"}, {\"type\": \"g\", \"column\": \"incident_address\", \"reason\": \"DOT has an unusually high null rate of 0.49 for incident_address\"}, {\"type\": \"g\", \"column\": \"incident_zip\", \"reason\": \"DHS has an unusually high null rate of 0.52 for incident_zip\"}, {\"type\": \"g\", \"column\": \"incident_address\", \"reason\": \"DHS has an unusually high null rate of 0.48 for incident_address\"}, {\"type\": \"g\", \"column\": \"city\", \"reason\": \"DHS has an unusually high null rate of 0.58 for city\"}]}"
+}

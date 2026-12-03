@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.115,
+ "input_tokens": 2458,
+ "output_tokens": 57,
+ "prompt_sha": "a22e869a4b8271afeb978292",
+ "text": "{\"flags\": [{\"row\": 1105, \"problems\": [\"c\"], \"reason\": \"created_date and closed_date use MM/DD/YYYY format instead of ISO format YYYY-MM-DDTHH:MM:SS.fff\"}]}"
+}

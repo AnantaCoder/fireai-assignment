@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.268,
+ "input_tokens": 1824,
+ "output_tokens": 476,
+ "prompt_sha": "a4c307c055f4cad57d0505c4",
+ "text": "[\n  {\"row\": 3378, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 6831, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 7334, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 7912, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 7978, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 8017, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 11174, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 11673, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 11714, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 14659, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 15026, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 16719, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 18450, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 19813, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 20605, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 20873, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 20878, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 23559, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 23701, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 26104, \"personal_data\": false, \"evidence\": \"\"}\n]"
+}

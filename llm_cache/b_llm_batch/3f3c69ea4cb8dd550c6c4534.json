@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.164,
+ "input_tokens": 3256,
+ "output_tokens": 251,
+ "prompt_sha": "3f3c69ea4cb8dd550c6c4534",
+ "text": "{\"problems\": [{\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DEP has an unusually high null rate (90%) in location_type.\"}, {\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DOB has an unusually high null rate (98%) in location_type.\"}, {\"type\": \"g\", \"column\": \"descriptor\", \"reason\": \"DHS has an unusually high null rate (74%) in descriptor.\"}, {\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DOT has an unusually high null rate (60%) in location_type.\"}, {\"type\": \"g\", \"column\": \"closed_date\", \"reason\": \"EDC has an unusually high null rate (61%) in closed_date.\"}, {\"type\": \"g\", \"column\": \"resolution_description\", \"reason\": \"EDC has an unusually high null rate (61%) in resolution_description.\"}, {\"type\": \"g\", \"column\": \"resolution_action_updated_date\", \"reason\": \"EDC has an unusually high null rate (61%) in resolution_action_updated_date.\"}]}"
+}

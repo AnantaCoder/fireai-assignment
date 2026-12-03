@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.178,
+ "input_tokens": 757,
+ "output_tokens": 245,
+ "prompt_sha": "c29721e9b0757a7e62673043",
+ "text": "{\n  \"fy\": null,\n  \"age\": 33,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 1600000,\n    \"per\": \"year\",\n    \"kind\": \"gross\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": {\n    \"amount\": 0,\n    \"per\": \"month\"\n  },\n  \"cities\": [],\n  \"sec80c\": \"unknown\",\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": \"Could you please specify the exact amount invested under Section 80C?\"\n}"
+}

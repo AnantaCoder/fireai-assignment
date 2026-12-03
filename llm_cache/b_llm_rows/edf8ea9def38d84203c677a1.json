@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.621,
+ "input_tokens": 4759,
+ "output_tokens": 158,
+ "prompt_sha": "edf8ea9def38d84203c677a1",
+ "text": "{\n  \"flags\": [\n    {\n      \"row\": 324,\n      \"problems\": [\"i\"],\n      \"reason\": \"incident_zip 10032 does not belong to borough BRONX\"\n    },\n    {\n      \"row\": 332,\n      \"problems\": [\"i\"],\n      \"reason\": \"incident_zip 10039 does not belong to borough BROOKLYN\"\n    },\n    {\n      \"row\": 341,\n      \"problems\": [\"i\"],\n      \"reason\": \"incident_zip 11105 does not belong to borough BROOKLYN\"\n    }\n  ]\n}"
+}

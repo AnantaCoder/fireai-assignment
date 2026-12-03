@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.064,
+ "input_tokens": 4683,
+ "output_tokens": 78,
+ "prompt_sha": "811ab0cd186b95a9010cb157",
+ "text": "{\"flags\": [{\"row\": 214, \"problems\": [\"f\"], \"reason\": \"near-duplicate of row 236 with same address, similar timestamp and complaint type\"}, {\"row\": 236, \"problems\": [\"f\"], \"reason\": \"near-duplicate of row 214 with same address, similar timestamp and complaint type\"}]}"
+}

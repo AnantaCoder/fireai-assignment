@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.196,
+ "input_tokens": 2562,
+ "output_tokens": 684,
+ "prompt_sha": "091cf32b7929397949b65ef1",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1325000,\n  \"total_tax\": 218400,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1400000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Deduction under Section 80D (Self)\",\n    \"amount\": -25000,\n    \"clause\": \"[S80D]\"\n   },\n   {\n    \"label\": \"Deduction under Section 80D (Parents)\",\n    \"amount\": -25000,\n    \"clause\": \"[S80D]\"\n   },\n   {\n    \"label\": \"Total Income\",\n    \"amount\": 1325000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab (Old Regime)\",\n    \"amount\": 210000,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 8400,\n    \"clause\": \"[CESS]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1325000,\n  \"total_tax\": 124800,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1400000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income\",\n    \"amount\": 1325000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab (New Regime)\",\n    \"amount\": 120000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 4800,\n    \"clause\": \"[CESS]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime is recommended because it results in a lower final tax liability (Rs 1,24,800) compared to the old regime (Rs 2,18,400), primarily due to the higher standard deduction of Rs 75,000 and more favorable tax slab rates under Section 115BAC.\"\n}"
+}

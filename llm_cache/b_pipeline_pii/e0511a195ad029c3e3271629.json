@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 0.842,
+ "input_tokens": 426,
+ "output_tokens": 123,
+ "prompt_sha": "e0511a195ad029c3e3271629",
+ "text": "{\n  \"results\": [\n    {\n      \"row\": 1921,\n      \"personal_data\": true,\n      \"evidence\": \"Luis Khan\"\n    },\n    {\n      \"row\": 1955,\n      \"personal_data\": true,\n      \"evidence\": \"aisha.obrien16@yahoo.com\"\n    },\n    {\n      \"row\": 1973,\n      \"personal_data\": false,\n      \"evidence\": \"\"\n    }\n  ]\n}"
+}

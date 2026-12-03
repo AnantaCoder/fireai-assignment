@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.259,
+ "input_tokens": 2594,
+ "output_tokens": 716,
+ "prompt_sha": "e6d1c548eadac5f785f61398",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1250000,\n  \"total_tax\": 203840,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Less: HRA Exemption\",\n    \"amount\": -200000,\n    \"clause\": \"[S10-13A]\"\n   },\n   {\n    \"label\": \"Less: Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1250000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab\",\n    \"amount\": 195000,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Add: Health and Education Cess (4%)\",\n    \"amount\": 7800,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 203840,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1425000,\n  \"total_tax\": 127400,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Less: Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1425000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab\",\n    \"amount\": 122500,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Add: Health and Education Cess (4%)\",\n    \"amount\": 4900,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 127400,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a lower tax liability (Rs 1,27,400) compared to the old regime (Rs 2,03,840) because of a higher standard deduction (Rs 75,000) and lower tax slab rates, making it the more beneficial choice.\"\n}"
+}

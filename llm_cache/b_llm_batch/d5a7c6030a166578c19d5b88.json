@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.782,
+ "input_tokens": 3274,
+ "output_tokens": 448,
+ "prompt_sha": "d5a7c6030a166578c19d5b88",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"b\",\n      \"column\": \"incident_zip\",\n      \"reason\": \"Expected schema defines incident_zip as object (string), but this batch has it as float64.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DEP has an unusually high null rate of 0.9 (90%) for the location_type column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"descriptor\",\n      \"reason\": \"DHS has an unusually high null rate of 0.74 (74%) for the descriptor column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOB has an unusually high null rate of 0.98 (98%) for the location_type column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOT has an unusually high null rate of 0.6 (60%) for the location_type column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"closed_date\",\n      \"reason\": \"EDC has an unusually high null rate of 0.61 (61%) for the closed_date column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"resolution_description\",\n      \"reason\": \"EDC has an unusually high null rate of 0.61 (61%) for the resolution_description column.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"resolution_action_updated_date\",\n      \"reason\": \"EDC has an unusually high null rate of 0.61 (61%) for the resolution_action_updated_date column.\"\n    }\n  ]\n}"
+}

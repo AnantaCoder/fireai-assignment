@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.998,
+ "input_tokens": 2578,
+ "output_tokens": 655,
+ "prompt_sha": "d82ace65c0e47ad76453c084",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 824990,\n  \"total_tax\": 81630,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 874990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 824990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slabs\",\n    \"amount\": 78498,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 3140,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 81638,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 799990,\n  \"total_tax\": 45750,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 874990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 799990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slabs\",\n    \"amount\": 39999.5,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 1600,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 45750,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime is recommended because it provides a higher standard deduction (Rs 75,000 vs Rs 50,000) and lower tax slab rates, resulting in a lower final tax liability of Rs 45,750 compared to Rs 81,630 under the old regime.\"\n}"
+}

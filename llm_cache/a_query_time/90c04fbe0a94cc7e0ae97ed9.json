@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.062,
+ "input_tokens": 2578,
+ "output_tokens": 622,
+ "prompt_sha": "90c04fbe0a94cc7e0ae97ed9",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 424990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 474990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 424990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 8750,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -8750,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 399990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 474990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 399990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 0,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": 0,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Both regimes result in zero tax liability due to available rebates and tax-free limits. The new regime provides a higher standard deduction of Rs 75,000 compared to Rs 50,000 under the old regime, and is the default regime.\"\n}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.61,
+ "input_tokens": 4951,
+ "output_tokens": 339,
+ "prompt_sha": "c1e307a0acb0ced770121f04",
+ "text": "[\n  {\"row\": 73, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 228 (unique_key 59719102)\"},\n  {\"row\": 228, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 73 (unique_key 59719102)\"},\n  {\"row\": 94, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 103 (unique_key 59726992)\"},\n  {\"row\": 103, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 94 (unique_key 59726992)\"},\n  {\"row\": 3, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 824 (unique_key 59874765)\"},\n  {\"row\": 824, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 3 (unique_key 59874765)\"},\n  {\"row\": 128, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 620 (unique_key 58762810)\"},\n  {\"row\": 620, \"problems\": [\"e\"], \"reason\": \"exact duplicate of row 128 (unique_key 58762810)\"}\n]"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 6,
+ "latency_s": 2.203,
+ "input_tokens": 2559,
+ "output_tokens": 719,
+ "prompt_sha": "5114c91f7e6aaf1263acd53c",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1200001,\n  \"total_tax\": 179400,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Deduction under Section 80C\",\n    \"amount\": -149999,\n    \"clause\": \"[S80C]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1200001,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 172500,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 6900,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 179400,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1425000,\n  \"total_tax\": 132600,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1425000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 127500,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 5100,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 132600,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime yields a lower total tax liability (Rs 1,32,600) compared to the old regime (Rs 1,79,400) because of the higher standard deduction (Rs 75,000) and more favorable slab rates, which outweigh the benefit of the 80C deduction under the old regime.\"\n}"
+}

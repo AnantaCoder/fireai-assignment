@@ -1,0 +1,596 @@
+{
+ "full_year": {
+  "total rows": 3224723,
+  "closed_date before created_date": 4313,
+  "closed_date equals created_date (zero duration)": 62611,
+  "closed_date missing": 61845,
+  "status Closed but no closed_date": 20251,
+  "closed_date set but status not Closed": 6875,
+  "closed_date after 2024-12-31": 26986,
+  "incident_zip missing": 38520,
+  "latitude/longitude missing": 48579,
+  "borough Unspecified": 5994,
+  "created exactly at midnight (time lost)": 2439
+ },
+ "sample_rows": 219000,
+ "findings": [
+  {
+   "issue": "closed_date before created_date",
+   "count": 327,
+   "share": 0.0014931506849315069,
+   "examples": [
+    {
+     "unique_key": 56432915,
+     "created_date": "2023-01-03T09:53:00.000",
+     "closed_date": "2022-12-30T09:53:00.000",
+     "agency": "DOT",
+     "complaint_type": "Street Light Condition"
+    },
+    {
+     "unique_key": 56432916,
+     "created_date": "2023-01-03T09:28:00.000",
+     "closed_date": "2022-12-30T09:28:00.000",
+     "agency": "DOT",
+     "complaint_type": "Street Light Condition"
+    },
+    {
+     "unique_key": 56433013,
+     "created_date": "2023-01-03T09:54:00.000",
+     "closed_date": "2022-12-30T09:54:00.000",
+     "agency": "DOT",
+     "complaint_type": "Street Light Condition"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "zero-duration requests (closed == created)",
+   "count": 4178,
+   "share": 0.019077625570776257,
+   "examples": [
+    {
+     "unique_key": 56414995,
+     "created_date": "2023-01-01T03:35:39.000",
+     "closed_date": "2023-01-01T03:35:39.000",
+     "agency": "DOHMH",
+     "complaint_type": "Rodent"
+    },
+    {
+     "unique_key": 56415067,
+     "created_date": "2023-01-01T12:14:24.000",
+     "closed_date": "2023-01-01T12:14:24.000",
+     "agency": "DOT",
+     "complaint_type": "Street Condition"
+    },
+    {
+     "unique_key": 56415154,
+     "created_date": "2023-01-01T22:07:37.000",
+     "closed_date": "2023-01-01T22:07:37.000",
+     "agency": "DOHMH",
+     "complaint_type": "Rodent"
+    }
+   ],
+   "note": "often auto-closed or bulk-closed; skews 'time to resolve' dashboards"
+  },
+  {
+   "issue": "resolved after > 1 year",
+   "count": 3531,
+   "share": 0.01612328767123288,
+   "examples": [
+    {
+     "unique_key": 56415073,
+     "created_date": "2023-01-01T13:56:51.000",
+     "closed_date": "2025-05-13T16:21:11.000",
+     "agency": "DPR",
+     "complaint_type": "New Tree Request"
+    },
+    {
+     "unique_key": 56415147,
+     "created_date": "2023-01-01T14:41:45.000",
+     "closed_date": "2024-12-24T00:00:00.000",
+     "agency": "DOB",
+     "complaint_type": "General Construction/Plumbing"
+    },
+    {
+     "unique_key": 56415175,
+     "created_date": "2023-01-01T14:04:15.000",
+     "closed_date": "2024-06-04T00:55:50.000",
+     "agency": "DOHMH",
+     "complaint_type": "Smoking"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "ZIP not 5 digits (but present)",
+   "count": 0,
+   "share": 0.0,
+   "examples": [],
+   "note": ""
+  },
+  {
+   "issue": "ZIP missing",
+   "count": 2701,
+   "share": 0.012333333333333333,
+   "examples": [
+    {
+     "unique_key": 56415008,
+     "agency": "NYPD",
+     "complaint_type": "Encampment",
+     "borough": "MANHATTAN"
+    },
+    {
+     "unique_key": 56415027,
+     "agency": "NYPD",
+     "complaint_type": "Encampment",
+     "borough": "QUEENS"
+    },
+    {
+     "unique_key": 56415061,
+     "agency": "DOT",
+     "complaint_type": "Highway Sign - Damaged",
+     "borough": "QUEENS"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "ZIP prefix belongs to a different borough",
+   "count": 125,
+   "share": 0.0005707762557077625,
+   "examples": [
+    {
+     "unique_key": 56464606,
+     "incident_zip": "10463",
+     "borough": "MANHATTAN",
+     "incident_address": "110 TERRACE VIEW AVENUE"
+    },
+    {
+     "unique_key": 56464617,
+     "incident_zip": "10463",
+     "borough": "MANHATTAN",
+     "incident_address": "110 TERRACE VIEW AVENUE"
+    },
+    {
+     "unique_key": 56482608,
+     "incident_zip": "10463",
+     "borough": "MANHATTAN",
+     "incident_address": "63 ADRIAN AVENUE"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "ZIP outside NYC prefixes",
+   "count": 16,
+   "share": 7.305936073059361e-05,
+   "examples": [
+    {
+     "unique_key": 56482573,
+     "incident_zip": "07071",
+     "borough": "Unspecified",
+     "city": "Lyndhurst"
+    },
+    {
+     "unique_key": 56581119,
+     "incident_zip": "12345",
+     "borough": "MANHATTAN",
+     "city": "NEW YORK"
+    },
+    {
+     "unique_key": 56765889,
+     "incident_zip": "40225",
+     "borough": "Unspecified",
+     "city": "Louieville"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "borough 'Unspecified'",
+   "count": 584,
+   "share": 0.0026666666666666666,
+   "examples": [
+    {
+     "unique_key": 56421509,
+     "agency": "DPR",
+     "incident_zip": null,
+     "city": null
+    },
+    {
+     "unique_key": 56421597,
+     "agency": "NYPD",
+     "incident_zip": null,
+     "city": null
+    },
+    {
+     "unique_key": 56421679,
+     "agency": "NYPD",
+     "incident_zip": null,
+     "city": null
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "coordinates missing",
+   "count": 3197,
+   "share": 0.014598173515981736,
+   "examples": [
+    {
+     "unique_key": 56414988,
+     "agency": "NYPD",
+     "incident_address": "149 STREET",
+     "borough": "QUEENS"
+    },
+    {
+     "unique_key": 56415011,
+     "agency": "NYPD",
+     "incident_address": "111 STREET",
+     "borough": "QUEENS"
+    },
+    {
+     "unique_key": 56415021,
+     "agency": "NYPD",
+     "incident_address": "OVINGTON AVENUE",
+     "borough": "BROOKLYN"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "coordinates outside NYC bounding box",
+   "count": 0,
+   "share": 0.0,
+   "examples": [],
+   "note": ""
+  },
+  {
+   "issue": "status Closed with no closed_date",
+   "count": 1118,
+   "share": 0.0051050228310502285,
+   "examples": [
+    {
+     "unique_key": 57953980,
+     "status": "Closed",
+     "closed_date": null,
+     "agency": "DHS"
+    },
+    {
+     "unique_key": 57954004,
+     "status": "Closed",
+     "closed_date": null,
+     "agency": "DHS"
+    },
+    {
+     "unique_key": 58017778,
+     "status": "Closed",
+     "closed_date": null,
+     "agency": "DHS"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "closed_date present but status not Closed",
+   "count": 452,
+   "share": 0.0020639269406392694,
+   "examples": [
+    {
+     "unique_key": 56421800,
+     "status": "Unspecified",
+     "closed_date": "2023-01-12T14:34:53.000",
+     "agency": "DSNY"
+    },
+    {
+     "unique_key": 56432915,
+     "status": "Pending",
+     "closed_date": "2022-12-30T09:53:00.000",
+     "agency": "DOT"
+    },
+    {
+     "unique_key": 56432916,
+     "status": "Pending",
+     "closed_date": "2022-12-30T09:28:00.000",
+     "agency": "DOT"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "open status but resolution text says work is done",
+   "count": 136,
+   "share": 0.0006210045662100456,
+   "examples": [
+    {
+     "unique_key": 56458759,
+     "status": "In Progress",
+     "resolution_description": "NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Transportation."
+    },
+    {
+     "unique_key": 56682160,
+     "status": "In Progress",
+     "resolution_description": "The Taxi and Limousine Commission (TLC) called and left a message for you. They need to speak with you to confirm the details of your complaint. If you do not respond within 14 days, your complaint will be closed."
+    },
+    {
+     "unique_key": 56707515,
+     "status": "In Progress",
+     "resolution_description": "NYC Parks determined that this issue is not within its jurisdiction. Please file a Service Request with the Department of Health and Mental Hygiene."
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "resolution_description missing on a Closed request",
+   "count": 919,
+   "share": 0.0041963470319634705,
+   "examples": [
+    {
+     "unique_key": 56421744,
+     "agency": "DSNY",
+     "complaint_type": "Graffiti"
+    },
+    {
+     "unique_key": 56421749,
+     "agency": "DSNY",
+     "complaint_type": "Graffiti"
+    },
+    {
+     "unique_key": 56482575,
+     "agency": "DSNY",
+     "complaint_type": "Graffiti"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "descriptor missing",
+   "count": 2428,
+   "share": 0.01108675799086758,
+   "examples": [
+    {
+     "unique_key": 56415082,
+     "agency": "DHS",
+     "complaint_type": "Homeless Person Assistance"
+    },
+    {
+     "unique_key": 56415183,
+     "agency": "DHS",
+     "complaint_type": "Homeless Person Assistance"
+    },
+    {
+     "unique_key": 56415656,
+     "agency": "DHS",
+     "complaint_type": "Homeless Person Assistance"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "phone/email pattern in resolution text (raw regex)",
+   "count": 6800,
+   "share": 0.031050228310502283,
+   "examples": [
+    {
+     "unique_key": 56414973,
+     "resolution_description": "The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.  If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+    },
+    {
+     "unique_key": 56415038,
+     "resolution_description": "The Department of Environmental Protection (DEP) didn't observe a violation of the NYC Air or Noise Code at the time of inspection and couldn't issue a summons.  If the problem still exists, please go to nyc.gov/311 or call 311 to file a new Service Request. If you're outside of New York City, please call (212) NEW-YORK (212-639-9675)."
+    },
+    {
+     "unique_key": 56415090,
+     "resolution_description": "The Department of Environment Protection inspected your complaint but could not find the problem you reported. If the condition persists, please call 311 (or 212-639-9675 if calling from a non-New York City area code) with more detailed information to submit a new complaint."
+    }
+   ],
+   "note": "almost all are agency hotlines / *.nyc.gov addresses, not personal data"
+  },
+  {
+   "issue": "possible personal data after allow-listing official contacts",
+   "count": 132,
+   "share": 0.0006027397260273973,
+   "examples": [
+    {
+     "unique_key": 56433409,
+     "resolution_description": "The Department of Consumer Affairs has determined that this issue should be referred to the New York State Office of the Attorney General. Customers may call (800) 771-7755 for more information."
+    },
+    {
+     "unique_key": 56448666,
+     "resolution_description": "The Department of Health and Mental Hygiene has reviewed the complaint and has referred it to another Office/Bureau/Agency. If you would like more information, you may call (646) 632-6104."
+    },
+    {
+     "unique_key": 56448705,
+     "resolution_description": "The Department of Sanitation (DSNY) will only remove abandoned motor vehicles (no boats) without license plates from private property.\u00c2\u00a0 If a motor vehicle is left abandoned on your property, you may ask the DSNY to remove it. Vehicles owned by the property owner are not eligible for this service. The property owner must complete a waiver and email it to customerservice@dsny.nyc.gov.\u00c2\u00a0 Access to the property is required and there will be a fee for removal."
+    }
+   ],
+   "note": "remaining hits need human/LLM review"
+  },
+  {
+   "issue": "exact duplicate rows (all fields but unique_key)",
+   "count": 168,
+   "share": 0.0007671232876712328,
+   "examples": [
+    {
+     "unique_key": 56487664,
+     "created_date": "2023-01-10T15:57:29.000",
+     "complaint_type": "HEAT/HOT WATER",
+     "incident_address": "3527 TIEMANN AVENUE"
+    },
+    {
+     "unique_key": 56487783,
+     "created_date": "2023-01-10T16:38:45.000",
+     "complaint_type": "PLUMBING",
+     "incident_address": "346 JEFFERSON AVENUE"
+    },
+    {
+     "unique_key": 56541158,
+     "created_date": "2023-01-16T16:56:18.000",
+     "complaint_type": "HEAT/HOT WATER",
+     "incident_address": "3525 DECATUR AVENUE"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "repeat reports: same agency/complaint/descriptor/address within 10 min",
+   "count": 2587,
+   "share": 0.011812785388127854,
+   "examples": [
+    {
+     "unique_key": 56415034,
+     "created_date": "2023-01-01T21:08:11.000",
+     "complaint_type": "Noise - Vehicle",
+     "incident_address": "144-12 LAKEWOOD AVENUE"
+    },
+    {
+     "unique_key": 56415109,
+     "created_date": "2023-01-01T19:17:37.000",
+     "complaint_type": "Noise - Street/Sidewalk",
+     "incident_address": "107 POST AVENUE"
+    },
+    {
+     "unique_key": 56415369,
+     "created_date": "2023-01-01T01:20:27.000",
+     "complaint_type": "Noise - Residential",
+     "incident_address": "28-04 33 AVENUE"
+    }
+   ],
+   "note": "mostly genuine multiple callers - a dashboard counting 'requests' double-counts incidents"
+  },
+  {
+   "issue": "city field disagrees with borough (Manhattan rows with city != NEW YORK)",
+   "count": 1646,
+   "share": 0.007515981735159817,
+   "examples": [
+    {
+     "unique_key": 56414986,
+     "city": "MANHATTAN",
+     "borough": "MANHATTAN",
+     "incident_zip": "10075"
+    },
+    {
+     "unique_key": 56415080,
+     "city": "MANHATTAN",
+     "borough": "MANHATTAN",
+     "incident_zip": "10003"
+    },
+    {
+     "unique_key": 56415479,
+     "city": "MANHATTAN",
+     "borough": "MANHATTAN",
+     "incident_zip": "10026"
+    }
+   ],
+   "note": ""
+  },
+  {
+   "issue": "created_date exactly midnight (time component lost)",
+   "count": 153,
+   "share": 0.0006986301369863014,
+   "examples": [
+    {
+     "unique_key": 56436349,
+     "created_date": "2023-01-04T00:00:00.000",
+     "agency": "DOHMH",
+     "complaint_type": "Food Poisoning"
+    },
+    {
+     "unique_key": 56458658,
+     "created_date": "2023-01-06T00:00:00.000",
+     "agency": "DOHMH",
+     "complaint_type": "Food Poisoning"
+    },
+    {
+     "unique_key": 56472896,
+     "created_date": "2023-01-08T00:00:00.000",
+     "agency": "DOHMH",
+     "complaint_type": "Food Poisoning"
+    }
+   ],
+   "note": ""
+  }
+ ],
+ "null_rate_by_agency": {
+  "incident_zip": {
+   "DCWP": 0.0,
+   "DEP": 0.001,
+   "DHS": 0.273,
+   "DOB": 0.005,
+   "DOE": 0.014,
+   "DOHMH": 0.001,
+   "DOT": 0.052,
+   "DPR": 0.002,
+   "DSNY": 0.019,
+   "EDC": 0.0,
+   "HPD": 0.0,
+   "NYPD": 0.008,
+   "OTI": 0.0,
+   "TLC": 0.019
+  },
+  "latitude": {
+   "DCWP": 0.015,
+   "DEP": 0.01,
+   "DHS": 0.01,
+   "DOB": 0.005,
+   "DOE": 0.0,
+   "DOHMH": 0.003,
+   "DOT": 0.137,
+   "DPR": 0.005,
+   "DSNY": 0.026,
+   "EDC": 0.0,
+   "HPD": 0.0,
+   "NYPD": 0.007,
+   "OTI": 0.0,
+   "TLC": 0.018
+  },
+  "descriptor": {
+   "DCWP": 0.0,
+   "DEP": 0.0,
+   "DHS": 0.831,
+   "DOB": 0.0,
+   "DOE": 0.0,
+   "DOHMH": 0.0,
+   "DOT": 0.0,
+   "DPR": 0.0,
+   "DSNY": 0.0,
+   "EDC": 0.0,
+   "HPD": 0.0,
+   "NYPD": 0.0,
+   "OTI": 0.0,
+   "TLC": 0.0
+  },
+  "location_type": {
+   "DCWP": 0.0,
+   "DEP": 0.973,
+   "DHS": 0.0,
+   "DOB": 0.998,
+   "DOE": 0.0,
+   "DOHMH": 0.0,
+   "DOT": 0.561,
+   "DPR": 0.0,
+   "DSNY": 0.007,
+   "EDC": 0.0,
+   "HPD": 0.0,
+   "NYPD": 0.0,
+   "OTI": 0.0,
+   "TLC": 0.114
+  },
+  "resolution_description": {
+   "DCWP": 0.0,
+   "DEP": 0.032,
+   "DHS": 0.0,
+   "DOB": 0.004,
+   "DOE": 0.0,
+   "DOHMH": 0.04,
+   "DOT": 0.0,
+   "DPR": 0.014,
+   "DSNY": 0.022,
+   "EDC": 0.258,
+   "HPD": 0.006,
+   "NYPD": 0.0,
+   "OTI": 0.222,
+   "TLC": 0.049
+  }
+ }
+}

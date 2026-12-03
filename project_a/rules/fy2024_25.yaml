@@ -1,0 +1,88 @@
+# Income-tax rules for a resident salaried individual, FY 2024-25 (AY 2025-26).
+# Source: Income-tax Act 1961 as amended by the Finance (No.2) Act 2024.
+# Every number below carries the clause it comes from; the engine copies that
+# clause onto each rupee it computes, which is what makes the answer traceable.
+#
+# Slab format: [from, to, rate]  (to = null means "and above")
+
+fy: "2024-25"
+assessment_year: "2025-26"
+
+rounding:
+  multiple: 10
+  income_clause: "Sec 288A (total income rounded to nearest Rs 10)"
+  tax_clause: "Sec 288B (tax rounded to nearest Rs 10)"
+
+cess:
+  rate: 0.04
+  clause: "Finance (No.2) Act 2024 s.2 - Health & Education Cess 4% on tax + surcharge"
+
+regimes:
+  old:
+    name: "Old regime"
+    standard_deduction:
+      amount: 50000
+      clause: "Sec 16(ia) - standard deduction Rs 50,000 (or salary, if lower)"
+    allowed: [hra, home_loan_interest, sec80c, sec80ccd_1b, sec80d]
+    slabs_by_age:
+      below_60:
+        clause: "First Schedule Part III Para A(I) - individual below 60"
+        slabs: [[0, 250000, 0.00], [250000, 500000, 0.05], [500000, 1000000, 0.20], [1000000, null, 0.30]]
+      60_to_79:
+        clause: "First Schedule Part III Para A(II) - senior citizen 60-79"
+        slabs: [[0, 300000, 0.00], [300000, 500000, 0.05], [500000, 1000000, 0.20], [1000000, null, 0.30]]
+      80_plus:
+        clause: "First Schedule Part III Para A(III) - super senior 80+"
+        slabs: [[0, 500000, 0.00], [500000, 1000000, 0.20], [1000000, null, 0.30]]
+    rebate_87a:
+      income_limit: 500000
+      max_rebate: 12500
+      marginal_relief: false
+      clause: "Sec 87A - rebate up to Rs 12,500 if total income <= Rs 5,00,000"
+    surcharge:
+      clause: "First Schedule Part III Para A - surcharge on income-tax"
+      relief_clause: "First Schedule Part III Para A proviso - marginal relief on surcharge"
+      bands: [[5000000, 0.10], [10000000, 0.15], [20000000, 0.25], [50000000, 0.37]]
+
+  new:
+    name: "New regime (Sec 115BAC)"
+    standard_deduction:
+      amount: 75000
+      clause: "Sec 16(ia) proviso - standard deduction Rs 75,000 under Sec 115BAC"
+    allowed: []   # 115BAC(2) disallows HRA, 24(b) self-occupied interest and Chapter VI-A deductions in scope
+    slabs:
+      clause: "Sec 115BAC(1A) - new regime slab rates"
+      slabs: [[0, 300000, 0.00], [300000, 700000, 0.05], [700000, 1000000, 0.10], [1000000, 1200000, 0.15], [1200000, 1500000, 0.20], [1500000, null, 0.30]]
+    rebate_87a:
+      income_limit: 700000
+      max_rebate: 25000
+      marginal_relief: true
+      clause: "Sec 87A proviso - rebate up to Rs 25,000 if total income <= Rs 7,00,000 (115BAC)"
+      relief_clause: "Sec 87A second proviso - marginal relief: tax limited to income above Rs 7,00,000"
+    surcharge:
+      clause: "First Schedule Part III Para A - surcharge (capped at 25% for 115BAC)"
+      relief_clause: "First Schedule Part III Para A proviso - marginal relief on surcharge"
+      bands: [[5000000, 0.10], [10000000, 0.15], [20000000, 0.25]]
+
+deductions:
+  hra:
+    clause: "Sec 10(13A) r/w Rule 2A - HRA exemption: least of HRA received, rent - 10% of salary, 50%/40% of salary"
+    metro_pct: 0.50
+    non_metro_pct: 0.40
+    rent_excess_pct: 0.10
+    metro_cities: [delhi, new delhi, mumbai, kolkata, chennai]
+  home_loan_interest:
+    cap: 200000
+    clause: "Sec 24(b) + Sec 71(3A) - self-occupied home-loan interest, max Rs 2,00,000"
+  sec80c:
+    cap: 150000
+    clause: "Sec 80C / 80CCE - max Rs 1,50,000"
+  sec80ccd_1b:
+    cap: 50000
+    clause: "Sec 80CCD(1B) - additional NPS contribution, max Rs 50,000"
+  sec80d:
+    self_cap: 25000
+    self_senior_cap: 50000
+    parents_cap: 25000
+    parents_senior_cap: 50000
+    clause: "Sec 80D - health insurance: self/family Rs 25,000 (Rs 50,000 if senior); parents Rs 25,000 (Rs 50,000 if senior)"

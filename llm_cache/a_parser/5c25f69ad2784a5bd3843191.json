@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 0.907,
+ "input_tokens": 747,
+ "output_tokens": 238,
+ "prompt_sha": "5c25f69ad2784a5bd3843191",
+ "text": "{\n  \"fy\": null,\n  \"age\": 33,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 12,\n    \"per\": null,\n    \"kind\": \"unspecified\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"cities\": [],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": \"Is your salary 12 lakhs per annum or per month, and which tax regime (old or new) and financial year would you like to calculate for?\"\n}"
+}

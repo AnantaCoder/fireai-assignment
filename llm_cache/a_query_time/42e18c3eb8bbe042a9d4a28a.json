@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.519,
+ "input_tokens": 2553,
+ "output_tokens": 680,
+ "prompt_sha": "42e18c3eb8bbe042a9d4a28a",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 499990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 549990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 499990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 12499.5,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -12499.5,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 474990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 549990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 474990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 8749.5,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -8749.5,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Both regimes result in zero final tax liability due to applicable rebates under Sec 87A for income up to Rs 5,00,000 under the old regime and up to Rs 7,00,000 under the new regime. The new regime is recommended as the default regime because it offers a higher standard deduction of Rs 75,000 compared to Rs 50,000 in the old regime, resulting in a lower taxable income.\"\n}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.18,
+ "input_tokens": 3103,
+ "output_tokens": 134,
+ "prompt_sha": "8bf724647290851adfc5b3c6",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"b\",\n      \"column\": \"unique_key\",\n      \"reason\": \"The 'unique_key' column type is 'object' in the batch but expected 'int64' according to the schema.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOB has a 100% null rate for location_type, and DEP (93%), DOT (58%), and DHS also show significant null rates.\"\n    }\n  ]\n}"
+}

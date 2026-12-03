@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 6,
+ "latency_s": 0.946,
+ "input_tokens": 759,
+ "output_tokens": 204,
+ "prompt_sha": "a5882ec8693fda3f0f23cad5",
+ "text": "{\"fy\": null, \"age\": 45, \"age_category\": null, \"salary\": {\"amount\": 1200000, \"per\": \"year\", \"kind\": \"unspecified\"}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": {\"amount\": 0, \"per\": \"year\"}, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": null, \"sec80d_parents\": null, \"parents_senior\": null, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [], \"contradictions\": [], \"llm_question\": \"Which financial year (FY 2024-25 or FY 2025-26) would you like to calculate taxes for?\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.602,
+ "input_tokens": 3092,
+ "output_tokens": 138,
+ "prompt_sha": "ffcc27408b527de3edc81dd3",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOB has a 100% null rate (1.0) for location_type, and DEP and DOT also exhibit very high null rates (87% and 63% respectively).\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"descriptor\",\n      \"reason\": \"DHS and DSNY have exceptionally high null rates for descriptor, at 79% and 59% respectively.\"\n    }\n  ]\n}"
+}

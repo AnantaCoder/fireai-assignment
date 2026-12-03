@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.03,
+ "input_tokens": 3105,
+ "output_tokens": 130,
+ "prompt_sha": "cc3f9d244cffe01e36fbf669",
+ "text": "{\"problems\": [{\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DOB has a 1.0 null rate for location_type, indicating an unusually high share of nulls.\"}, {\"type\": \"g\", \"column\": \"location_type\", \"reason\": \"DHS has an 0.88 null rate for descriptor, indicating an unusually high share of nulls.\"}, {\"type\": \"g\", \"column\": \"closed_date\", \"reason\": \"DHS has an 0.71 null rate for closed_date, indicating an unusually high share of nulls.\"}]}"
+}

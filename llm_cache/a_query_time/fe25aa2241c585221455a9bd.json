@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 5,
+ "latency_s": 2.203,
+ "input_tokens": 2559,
+ "output_tokens": 736,
+ "prompt_sha": "fe25aa2241c585221455a9bd",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1200001,\n  \"total_tax\": 182780,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Deduction under Section 80C\",\n    \"amount\": -149999,\n    \"clause\": \"[S80C]\"\n   },\n   {\n    \"label\": \"Total Income\",\n    \"amount\": 1200001,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Total Income\",\n    \"amount\": 175750.3,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 7030.012,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 182780,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1425000,\n  \"total_tax\": 148200,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income\",\n    \"amount\": 1425000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Total Income\",\n    \"amount\": 142500,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 5700,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 148200,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a lower tax liability (Rs 1,48,200) compared to the old regime (Rs 1,82,780) because of the higher standard deduction (Rs 75,000) and more favorable tax slabs, despite the taxpayer utilizing the Rs 1,49,999 deduction under Section 80C in the old regime.\"\n}"
+}

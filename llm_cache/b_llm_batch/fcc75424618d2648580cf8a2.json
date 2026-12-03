@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.446,
+ "input_tokens": 3124,
+ "output_tokens": 301,
+ "prompt_sha": "fcc75424618d2648580cf8a2",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"b\",\n      \"column\": \"latitude\",\n      \"reason\": \"The 'latitude' column has type 'object' instead of expected 'float64'.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"Agency DOB has a null rate of 1.0 (100%) for location_type.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"Agency DEP has an unusually high null rate of 0.87 for location_type.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"Agency DOT has an unusually high null rate of 0.63 for location_type.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"descriptor\",\n      \"reason\": \"Agency DHS has an unusually high null rate of 0.79 for descriptor.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"closed_date\",\n      \"reason\": \"Agency DHS has an unusually high null rate of 0.61 for closed_date.\"\n    }\n  ]\n}"
+}

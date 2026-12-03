@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.894,
+ "input_tokens": 4790,
+ "output_tokens": 498,
+ "prompt_sha": "c2d6dcaa7b2b73446e9a762a",
+ "text": "{\n  \"flags\": [\n    {\n      \"row\": 4,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'Illegal Parking' but descriptor is 'Condition Attracting Rodents' which does not fit.\"\n    },\n    {\n      \"row\": 21,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'HEAT/HOT WATER' but descriptor is 'Trash' which does not fit.\"\n    },\n    {\n      \"row\": 168,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'APPLIANCE' but descriptor is 'Loud Music/Party' which does not fit.\"\n    },\n    {\n      \"row\": 182,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'Overgrown Tree/Branches' but descriptor is 'CEILING' which does not fit.\"\n    },\n    {\n      \"row\": 199,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'Noise - Residential' but descriptor is 'Sewer Backup (Use Comments) (SA)' which does not fit.\"\n    },\n    {\n      \"row\": 215,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'PAINT/PLASTER' but descriptor is 'Recycling - Paper' which does not fit.\"\n    },\n    {\n      \"row\": 224,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'Noise - Residential' but descriptor is 'SLOW LEAK' which does not fit.\"\n    },\n    {\n      \"row\": 295,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'Blocked Driveway' but descriptor is 'Ewaste appointment' which does not fit.\"\n    },\n    {\n      \"row\": 312,\n      \"problems\": [\"j\"],\n      \"reason\": \"complaint_type is 'Noise - Residential' but descriptor is 'Blocked Bike Lane' which does not fit.\"\n    }\n  ]\n}"
+}

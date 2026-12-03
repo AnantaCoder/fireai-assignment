@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.381,
+ "input_tokens": 763,
+ "output_tokens": 277,
+ "prompt_sha": "1719f5a09afede96211b736a",
+ "text": "{\n  \"fy\": null,\n  \"age\": 30,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 80000,\n    \"per\": \"month\",\n    \"kind\": \"unspecified\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": {\n    \"amount\": 0,\n    \"per\": \"year\"\n  },\n  \"cities\": [],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": \"You mentioned earning 80,000 a month and also about 15 lakh a year, which conflict mathematically (80,000/month is 9.6 lakh/year). Which salary figure is correct?\"\n}"
+}

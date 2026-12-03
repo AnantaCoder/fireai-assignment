@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.945,
+ "input_tokens": 2593,
+ "output_tokens": 622,
+ "prompt_sha": "bf3d7b62c12804cc79ad2b61",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1150000,\n  \"total_tax\": 171600,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1200000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"HRA Exemption\",\n    \"amount\": -140000,\n    \"clause\": \"[S10-13A]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1150000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab\",\n    \"amount\": 165000,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 6600,\n    \"clause\": \"[CESS]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1125000,\n  \"total_tax\": 75400,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1200000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1125000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab\",\n    \"amount\": 72500,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 2900,\n    \"clause\": \"[CESS]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a lower tax liability (Rs 75,400) compared to the old regime (Rs 1,71,600) due to a higher standard deduction (Rs 75,000) and more favorable tax slabs, alongside the Section 87A rebate.\"\n}"
+}

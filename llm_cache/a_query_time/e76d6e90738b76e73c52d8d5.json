@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.346,
+ "input_tokens": 2594,
+ "output_tokens": 715,
+ "prompt_sha": "e76d6e90738b76e73c52d8d5",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1133090,\n  \"total_tax\": 178550,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1442000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Less: HRA Exemption\",\n    \"amount\": -230910,\n    \"clause\": \"[S10-13A]\"\n   },\n   {\n    \"label\": \"Less: Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1133090,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab\",\n    \"amount\": 152927,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Add: Health and Education Cess (4%)\",\n    \"amount\": 6117,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 178550,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1367000,\n  \"total_tax\": 113360,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1442000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Less: Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1367000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slab\",\n    \"amount\": 109000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Add: Health and Education Cess (4%)\",\n    \"amount\": 4360,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 113360,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a lower tax liability (Rs 113,360) compared to the old regime (Rs 178,550), primarily due to the higher standard deduction (Rs 75,000) and more favorable tax slabs under Section 115BAC.\"\n}"
+}

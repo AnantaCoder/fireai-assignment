@@ -1,0 +1,6644 @@
+[
+ {
+  "id": "2024-25-001",
+  "category": "edge-new",
+  "note": "new-regime taxable income 300000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 374990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 324990,
+   "old_tax": 0,
+   "new_taxable": 299990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-002",
+  "category": "edge-new",
+  "note": "new-regime taxable income 300000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 375000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 325000,
+   "old_tax": 0,
+   "new_taxable": 300000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-003",
+  "category": "edge-new",
+  "note": "new-regime taxable income 300000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 375005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 325010,
+   "old_tax": 0,
+   "new_taxable": 300010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-004",
+  "category": "edge-new",
+  "note": "new-regime taxable income 300000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 375010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 325010,
+   "old_tax": 0,
+   "new_taxable": 300010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-005",
+  "category": "edge-new",
+  "note": "new-regime taxable income 700000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 774990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 724990,
+   "old_tax": 59800,
+   "new_taxable": 699990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-006",
+  "category": "edge-new",
+  "note": "new-regime taxable income 700000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 775000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 725000,
+   "old_tax": 59800,
+   "new_taxable": 700000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-007",
+  "category": "edge-new",
+  "note": "new-regime taxable income 700000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 775005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 725010,
+   "old_tax": 59800,
+   "new_taxable": 700010,
+   "new_tax": 10,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-008",
+  "category": "edge-new",
+  "note": "new-regime taxable income 700000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 775010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 725010,
+   "old_tax": 59800,
+   "new_taxable": 700010,
+   "new_tax": 10,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-009",
+  "category": "edge-new",
+  "note": "new-regime taxable income 722220-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 797210,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 747210,
+   "old_tax": 64420,
+   "new_taxable": 722210,
+   "new_tax": 23100,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-010",
+  "category": "edge-new",
+  "note": "new-regime taxable income 722220+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 797220,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 747220,
+   "old_tax": 64420,
+   "new_taxable": 722220,
+   "new_tax": 23110,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-011",
+  "category": "edge-new",
+  "note": "new-regime taxable income 722220+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 797225,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 747230,
+   "old_tax": 64420,
+   "new_taxable": 722230,
+   "new_tax": 23110,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-012",
+  "category": "edge-new",
+  "note": "new-regime taxable income 722220+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 797230,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 747230,
+   "old_tax": 64420,
+   "new_taxable": 722230,
+   "new_tax": 23110,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-013",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1074990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1024990,
+   "old_tax": 124800,
+   "new_taxable": 999990,
+   "new_tax": 52000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-014",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1075000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1025000,
+   "old_tax": 124800,
+   "new_taxable": 1000000,
+   "new_tax": 52000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-015",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1000000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1075005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1025010,
+   "old_tax": 124800,
+   "new_taxable": 1000010,
+   "new_tax": 52000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-016",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1075010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1025010,
+   "old_tax": 124800,
+   "new_taxable": 1000010,
+   "new_tax": 52000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-017",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1200000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1274990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1224990,
+   "old_tax": 187200,
+   "new_taxable": 1199990,
+   "new_tax": 83200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-018",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1200000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1275000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1225000,
+   "old_tax": 187200,
+   "new_taxable": 1200000,
+   "new_tax": 83200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-019",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1200000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1275005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1225010,
+   "old_tax": 187200,
+   "new_taxable": 1200010,
+   "new_tax": 83200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-020",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1200000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1275010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1225010,
+   "old_tax": 187200,
+   "new_taxable": 1200010,
+   "new_tax": 83200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-021",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1500000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1574990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1524990,
+   "old_tax": 280800,
+   "new_taxable": 1499990,
+   "new_tax": 145600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-022",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1500000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1525000,
+   "old_tax": 280800,
+   "new_taxable": 1500000,
+   "new_tax": 145600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-023",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1500000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1575005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1525010,
+   "old_tax": 280800,
+   "new_taxable": 1500010,
+   "new_tax": 145600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-024",
+  "category": "edge-new",
+  "note": "new-regime taxable income 1500000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1575010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1525010,
+   "old_tax": 280800,
+   "new_taxable": 1500010,
+   "new_tax": 145600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-025",
+  "category": "edge-new",
+  "note": "new-regime taxable income 5000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5074990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5024990,
+   "old_tax": 1390990,
+   "new_taxable": 4999990,
+   "new_tax": 1237600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-026",
+  "category": "edge-new",
+  "note": "new-regime taxable income 5000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5075000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5025000,
+   "old_tax": 1391000,
+   "new_taxable": 5000000,
+   "new_tax": 1237600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-027",
+  "category": "edge-new",
+  "note": "new-regime taxable income 5000000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5075005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5025010,
+   "old_tax": 1391010,
+   "new_taxable": 5000010,
+   "new_tax": 1237610,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-028",
+  "category": "edge-new",
+  "note": "new-regime taxable income 5000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5075010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5025010,
+   "old_tax": 1391010,
+   "new_taxable": 5000010,
+   "new_tax": 1237610,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-029",
+  "category": "edge-new",
+  "note": "new-regime taxable income 10000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10074990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10024990,
+   "old_tax": 3243490,
+   "new_taxable": 9999990,
+   "new_tax": 3077360,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-030",
+  "category": "edge-new",
+  "note": "new-regime taxable income 10000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10075000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10025000,
+   "old_tax": 3243500,
+   "new_taxable": 10000000,
+   "new_tax": 3077360,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-031",
+  "category": "edge-new",
+  "note": "new-regime taxable income 10000000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10075005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10025010,
+   "old_tax": 3243510,
+   "new_taxable": 10000010,
+   "new_tax": 3077370,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-032",
+  "category": "edge-new",
+  "note": "new-regime taxable income 10000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10075010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10025010,
+   "old_tax": 3243510,
+   "new_taxable": 10000010,
+   "new_tax": 3077370,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-033",
+  "category": "edge-new",
+  "note": "new-regime taxable income 20000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20074990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20024990,
+   "old_tax": 6977740,
+   "new_taxable": 19999990,
+   "new_tax": 6805240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-034",
+  "category": "edge-new",
+  "note": "new-regime taxable income 20000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20075000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20025000,
+   "old_tax": 6977750,
+   "new_taxable": 20000000,
+   "new_tax": 6805240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-035",
+  "category": "edge-new",
+  "note": "new-regime taxable income 20000000+5",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20075005,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20025010,
+   "old_tax": 6977760,
+   "new_taxable": 20000010,
+   "new_tax": 6805250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-036",
+  "category": "edge-new",
+  "note": "new-regime taxable income 20000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20075010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20025010,
+   "old_tax": 6977760,
+   "new_taxable": 20000010,
+   "new_tax": 6805250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-037",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 250000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 299990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 249990,
+   "old_tax": 0,
+   "new_taxable": 224990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-038",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 250000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 300000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 250000,
+   "old_tax": 0,
+   "new_taxable": 225000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-039",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 250000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 300010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 250010,
+   "old_tax": 0,
+   "new_taxable": 225010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-040",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 500000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 549990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 499990,
+   "old_tax": 0,
+   "new_taxable": 474990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-041",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 500000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 500000,
+   "old_tax": 0,
+   "new_taxable": 475000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-042",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 500000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 550010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 500010,
+   "old_tax": 13000,
+   "new_taxable": 475010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-043",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 1000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 999990,
+   "old_tax": 117000,
+   "new_taxable": 974990,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-044",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 1000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1000000,
+   "old_tax": 117000,
+   "new_taxable": 975000,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-045",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 1000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1000010,
+   "old_tax": 117000,
+   "new_taxable": 975010,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-046",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 5000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 4999990,
+   "old_tax": 1365000,
+   "new_taxable": 4974990,
+   "new_tax": 1229800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-047",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 5000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5000000,
+   "old_tax": 1365000,
+   "new_taxable": 4975000,
+   "new_tax": 1229800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-048",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 5000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5000010,
+   "old_tax": 1365010,
+   "new_taxable": 4975010,
+   "new_tax": 1229800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-049",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 10000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 9999990,
+   "old_tax": 3217500,
+   "new_taxable": 9974990,
+   "new_tax": 3068780,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-050",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 10000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10000000,
+   "old_tax": 3217500,
+   "new_taxable": 9975000,
+   "new_tax": 3068780,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-051",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 10000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10000010,
+   "old_tax": 3217510,
+   "new_taxable": 9975010,
+   "new_tax": 3068780,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-052",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 20000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 19999990,
+   "old_tax": 6951750,
+   "new_taxable": 19974990,
+   "new_tax": 6796270,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-053",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 20000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20000000,
+   "old_tax": 6951750,
+   "new_taxable": 19975000,
+   "new_tax": 6796270,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-054",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 20000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20000010,
+   "old_tax": 6951760,
+   "new_taxable": 19975010,
+   "new_tax": 6796270,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-055",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 50000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 50049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 49999990,
+   "old_tax": 19256250,
+   "new_taxable": 49974990,
+   "new_tax": 19087250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-056",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 50000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 50050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 50000000,
+   "old_tax": 19256250,
+   "new_taxable": 49975000,
+   "new_tax": 19087250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-057",
+  "category": "edge-old",
+  "note": "old-regime age 30 taxable 50000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 50050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 50000010,
+   "old_tax": 19256260,
+   "new_taxable": 49975010,
+   "new_tax": 19087250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-058",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 300000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 349990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 299990,
+   "old_tax": 0,
+   "new_taxable": 274990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-059",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 300000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 350000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 300000,
+   "old_tax": 0,
+   "new_taxable": 275000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-060",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 300000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 350010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 300010,
+   "old_tax": 0,
+   "new_taxable": 275010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-061",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 500000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 549990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 499990,
+   "old_tax": 0,
+   "new_taxable": 474990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-062",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 500000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 500000,
+   "old_tax": 0,
+   "new_taxable": 475000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-063",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 500000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 550010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 500010,
+   "old_tax": 10400,
+   "new_taxable": 475010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-064",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 1000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 1049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 999990,
+   "old_tax": 114400,
+   "new_taxable": 974990,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-065",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 1000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 1050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1000000,
+   "old_tax": 114400,
+   "new_taxable": 975000,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-066",
+  "category": "edge-old",
+  "note": "old-regime age 65 taxable 1000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 65,
+   "gross_salary": 1050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1000010,
+   "old_tax": 114400,
+   "new_taxable": 975010,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-067",
+  "category": "edge-old",
+  "note": "old-regime age 85 taxable 500000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 85,
+   "gross_salary": 549990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 499990,
+   "old_tax": 0,
+   "new_taxable": 474990,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-068",
+  "category": "edge-old",
+  "note": "old-regime age 85 taxable 500000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 85,
+   "gross_salary": 550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 500000,
+   "old_tax": 0,
+   "new_taxable": 475000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-069",
+  "category": "edge-old",
+  "note": "old-regime age 85 taxable 500000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 85,
+   "gross_salary": 550010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 500010,
+   "old_tax": 0,
+   "new_taxable": 475010,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-070",
+  "category": "edge-old",
+  "note": "old-regime age 85 taxable 1000000-10",
+  "input": {
+   "fy": "2024-25",
+   "age": 85,
+   "gross_salary": 1049990,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 999990,
+   "old_tax": 104000,
+   "new_taxable": 974990,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-071",
+  "category": "edge-old",
+  "note": "old-regime age 85 taxable 1000000+0",
+  "input": {
+   "fy": "2024-25",
+   "age": 85,
+   "gross_salary": 1050000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1000000,
+   "old_tax": 104000,
+   "new_taxable": 975000,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-072",
+  "category": "edge-old",
+  "note": "old-regime age 85 taxable 1000000+10",
+  "input": {
+   "fy": "2024-25",
+   "age": 85,
+   "gross_salary": 1050010,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1000010,
+   "old_tax": 104000,
+   "new_taxable": 975010,
+   "new_tax": 49400,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-073",
+  "category": "edge-age",
+  "note": "age 59",
+  "input": {
+   "fy": "2024-25",
+   "age": 59,
+   "gross_salary": 900000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 825000,
+   "old_tax": 80600,
+   "new_taxable": 825000,
+   "new_tax": 33800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-074",
+  "category": "edge-age",
+  "note": "age 60",
+  "input": {
+   "fy": "2024-25",
+   "age": 60,
+   "gross_salary": 900000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 810000,
+   "old_tax": 74880,
+   "new_taxable": 825000,
+   "new_tax": 33800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-075",
+  "category": "edge-age",
+  "note": "age 79",
+  "input": {
+   "fy": "2024-25",
+   "age": 79,
+   "gross_salary": 900000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 810000,
+   "old_tax": 74880,
+   "new_taxable": 825000,
+   "new_tax": 33800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-076",
+  "category": "edge-age",
+  "note": "age 80",
+  "input": {
+   "fy": "2024-25",
+   "age": 80,
+   "gross_salary": 900000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 810000,
+   "old_tax": 64480,
+   "new_taxable": 825000,
+   "new_tax": 33800,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-077",
+  "category": "cap",
+  "note": "sec80c=149999",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 149999,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1300000,
+   "old_tax": 210600,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-078",
+  "category": "cap",
+  "note": "sec80c=150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1300000,
+   "old_tax": 210600,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-079",
+  "category": "cap",
+  "note": "sec80c=150001",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150001,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1300000,
+   "old_tax": 210600,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-080",
+  "category": "cap",
+  "note": "sec80c=300000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 300000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1300000,
+   "old_tax": 210600,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-081",
+  "category": "cap",
+  "note": "sec80ccd_1b=49999",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 49999,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1400000,
+   "old_tax": 241800,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-082",
+  "category": "cap",
+  "note": "sec80ccd_1b=50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1400000,
+   "old_tax": 241800,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-083",
+  "category": "cap",
+  "note": "sec80ccd_1b=50001",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 50001,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1400000,
+   "old_tax": 241800,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-084",
+  "category": "cap",
+  "note": "sec80ccd_1b=100000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 100000,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1400000,
+   "old_tax": 241800,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-085",
+  "category": "cap",
+  "note": "home_loan_interest=199999",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 199999
+  },
+  "expected": {
+   "old_taxable": 1250000,
+   "old_tax": 195000,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-086",
+  "category": "cap",
+  "note": "home_loan_interest=200000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 1250000,
+   "old_tax": 195000,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-087",
+  "category": "cap",
+  "note": "home_loan_interest=200001",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200001
+  },
+  "expected": {
+   "old_taxable": 1250000,
+   "old_tax": 195000,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-088",
+  "category": "cap",
+  "note": "home_loan_interest=400000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 400000
+  },
+  "expected": {
+   "old_taxable": 1250000,
+   "old_tax": 195000,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-089",
+  "category": "cap-80d",
+  "note": "80D self 25000 parents 25000 age 30 parents_senior False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 25000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1300000,
+   "old_tax": 210600,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-090",
+  "category": "cap-80d",
+  "note": "80D self 30000 parents 30000 age 30 parents_senior False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 30000,
+   "sec80d_parents": 30000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1300000,
+   "old_tax": 210600,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-091",
+  "category": "cap-80d",
+  "note": "80D self 25000 parents 50000 age 30 parents_senior True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1275000,
+   "old_tax": 202800,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-092",
+  "category": "cap-80d",
+  "note": "80D self 30000 parents 60000 age 30 parents_senior True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 30000,
+   "sec80d_parents": 60000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1275000,
+   "old_tax": 202800,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-093",
+  "category": "cap-80d",
+  "note": "80D self 50000 parents 50000 age 62 parents_senior True",
+  "input": {
+   "fy": "2024-25",
+   "age": 62,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 50000,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1250000,
+   "old_tax": 192400,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-094",
+  "category": "cap-80d",
+  "note": "80D self 60000 parents 10000 age 62 parents_senior False",
+  "input": {
+   "fy": "2024-25",
+   "age": 62,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 60000,
+   "sec80d_parents": 10000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1290000,
+   "old_tax": 204880,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-095",
+  "category": "cap-80d",
+  "note": "80D self 24999 parents 49999 age 45 parents_senior True",
+  "input": {
+   "fy": "2024-25",
+   "age": 45,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 24999,
+   "sec80d_parents": 49999,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1275000,
+   "old_tax": 202800,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-096",
+  "category": "cap-80d",
+  "note": "80D self 25001 parents 50001 age 45 parents_senior True",
+  "input": {
+   "fy": "2024-25",
+   "age": 45,
+   "gross_salary": 1400000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25001,
+   "sec80d_parents": 50001,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1275000,
+   "old_tax": 202800,
+   "new_taxable": 1325000,
+   "new_tax": 109200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-097",
+  "category": "hra",
+  "note": "HRA received binds metro=True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 100000,
+   "rent_paid": 400000,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1050000,
+   "old_tax": 132600,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-098",
+  "category": "hra",
+  "note": "rent-10% binds metro=True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 300000,
+   "rent_paid": 200000,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1010000,
+   "old_tax": 120120,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-099",
+  "category": "hra",
+  "note": "50/40% of salary binds metro=True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 500000,
+   "hra_received": 300000,
+   "rent_paid": 600000,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1200000,
+   "old_tax": 179400,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-100",
+  "category": "hra",
+  "note": "rent below 10% of salary -> 0 metro=True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 200000,
+   "rent_paid": 50000,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1150000,
+   "old_tax": 163800,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-101",
+  "category": "hra",
+  "note": "HRA received but no rent -> 0 metro=True",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 200000,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1150000,
+   "old_tax": 163800,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-102",
+  "category": "hra",
+  "note": "HRA received binds metro=False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 100000,
+   "rent_paid": 400000,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1050000,
+   "old_tax": 132600,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-103",
+  "category": "hra",
+  "note": "rent-10% binds metro=False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 300000,
+   "rent_paid": 200000,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1010000,
+   "old_tax": 120120,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-104",
+  "category": "hra",
+  "note": "50/40% of salary binds metro=False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1500000,
+   "basic_da": 500000,
+   "hra_received": 300000,
+   "rent_paid": 600000,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1250000,
+   "old_tax": 195000,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-105",
+  "category": "hra",
+  "note": "rent below 10% of salary -> 0 metro=False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 200000,
+   "rent_paid": 50000,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1150000,
+   "old_tax": 163800,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-106",
+  "category": "hra",
+  "note": "HRA received but no rent -> 0 metro=False",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 1200000,
+   "basic_da": 600000,
+   "hra_received": 200000,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1150000,
+   "old_tax": 163800,
+   "new_taxable": 1125000,
+   "new_tax": 71500,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-107",
+  "category": "floor",
+  "note": "deductions exceed income",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 300000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 0,
+   "old_tax": 0,
+   "new_taxable": 225000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-108",
+  "category": "floor",
+  "note": "zero salary",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 0,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 0,
+   "old_tax": 0,
+   "new_taxable": 0,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-109",
+  "category": "floor",
+  "note": "salary below standard deduction",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 40000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 0,
+   "old_tax": 0,
+   "new_taxable": 0,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-110",
+  "category": "combo",
+  "note": "everything maxed, metro",
+  "input": {
+   "fy": "2024-25",
+   "age": 40,
+   "gross_salary": 2500000,
+   "basic_da": 1000000,
+   "hra_received": 400000,
+   "rent_paid": 480000,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 1595000,
+   "old_tax": 302640,
+   "new_taxable": 2425000,
+   "new_tax": 434200,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-111",
+  "category": "random",
+  "note": "random profile 0",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 1262000,
+   "basic_da": 631000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 987000,
+   "old_tax": 114300,
+   "new_taxable": 1187000,
+   "new_tax": 81170,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-112",
+  "category": "random",
+  "note": "random profile 1",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 39800000,
+   "basic_da": 15920000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 39560000,
+   "old_tax": 15184650,
+   "new_taxable": 39725000,
+   "new_tax": 15089750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-113",
+  "category": "random",
+  "note": "random profile 2",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 18700000,
+   "basic_da": 7480000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 18500000,
+   "old_tax": 6410560,
+   "new_taxable": 18625000,
+   "new_tax": 6311890,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-114",
+  "category": "random",
+  "note": "random profile 3",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 1133000,
+   "basic_da": 453200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 713000,
+   "old_tax": 57300,
+   "new_taxable": 1058000,
+   "new_tax": 61050,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-115",
+  "category": "random",
+  "note": "random profile 4",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 2705000,
+   "basic_da": 1082000,
+   "hra_received": 541000,
+   "rent_paid": 777153,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 1689000,
+   "old_tax": 318970,
+   "new_taxable": 2630000,
+   "new_tax": 498160,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-116",
+  "category": "random",
+  "note": "random profile 5",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 27150000,
+   "basic_da": 10860000,
+   "hra_received": 4344000,
+   "rent_paid": 6515433,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 22666000,
+   "old_tax": 8595990,
+   "new_taxable": 27075000,
+   "new_tax": 10156250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-117",
+  "category": "random",
+  "note": "random profile 6",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 53200000,
+   "basic_da": 26600000,
+   "hra_received": 13300000,
+   "rent_paid": 10652445,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 44992560,
+   "old_tax": 17300100,
+   "new_taxable": 53125000,
+   "new_tax": 20315750,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-118",
+  "category": "random",
+  "note": "random profile 7",
+  "input": {
+   "fy": "2024-25",
+   "age": 33,
+   "gross_salary": 1379000,
+   "basic_da": 551600,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 1029000,
+   "old_tax": 126050,
+   "new_taxable": 1304000,
+   "new_tax": 104830,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-119",
+  "category": "random",
+  "note": "random profile 8",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 1414000,
+   "basic_da": 565600,
+   "hra_received": 226240,
+   "rent_paid": 340869,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 897760,
+   "old_tax": 95730,
+   "new_taxable": 1339000,
+   "new_tax": 112110,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-120",
+  "category": "random",
+  "note": "random profile 9",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 638000,
+   "basic_da": 255200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 188000,
+   "old_tax": 0,
+   "new_taxable": 563000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-121",
+  "category": "random",
+  "note": "random profile 10",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 1500000,
+   "basic_da": 600000,
+   "hra_received": 240000,
+   "rent_paid": 305627,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1010000,
+   "old_tax": 107120,
+   "new_taxable": 1425000,
+   "new_tax": 130000,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-122",
+  "category": "random",
+  "note": "random profile 11",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 52450000,
+   "basic_da": 26225000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 52035000,
+   "old_tax": 21372650,
+   "new_taxable": 52375000,
+   "new_tax": 20023250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-123",
+  "category": "random",
+  "note": "random profile 12",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 5350000,
+   "basic_da": 2675000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 5125000,
+   "old_tax": 1495000,
+   "new_taxable": 5275000,
+   "new_tax": 1455740,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-124",
+  "category": "random",
+  "note": "random profile 13",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 4040000,
+   "basic_da": 2020000,
+   "hra_received": 1010000,
+   "rent_paid": 1588911,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 2892000,
+   "old_tax": 704700,
+   "new_taxable": 3965000,
+   "new_tax": 914680,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-125",
+  "category": "random",
+  "note": "random profile 14",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 438000,
+   "basic_da": 219000,
+   "hra_received": 109500,
+   "rent_paid": 83372,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 101530,
+   "old_tax": 0,
+   "new_taxable": 363000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-126",
+  "category": "random",
+  "note": "random profile 15",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 49550000,
+   "basic_da": 19820000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 49125000,
+   "old_tax": 18915000,
+   "new_taxable": 49475000,
+   "new_tax": 18892250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-127",
+  "category": "random",
+  "note": "random profile 16",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 27700000,
+   "basic_da": 11080000,
+   "hra_received": 5540000,
+   "rent_paid": 6420103,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 23028000,
+   "old_tax": 8733920,
+   "new_taxable": 27625000,
+   "new_tax": 10370750,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-128",
+  "category": "random",
+  "note": "random profile 17",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 23650000,
+   "basic_da": 9460000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 23450000,
+   "old_tax": 8901750,
+   "new_taxable": 23575000,
+   "new_tax": 8791250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-129",
+  "category": "random",
+  "note": "random profile 18",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 951000,
+   "basic_da": 380400,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 501000,
+   "old_tax": 13210,
+   "new_taxable": 876000,
+   "new_tax": 39100,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-130",
+  "category": "random",
+  "note": "random profile 19",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 44950000,
+   "basic_da": 17980000,
+   "hra_received": 7192000,
+   "rent_paid": 6363965,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 40244040,
+   "old_tax": 15451430,
+   "new_taxable": 44875000,
+   "new_tax": 17098250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-131",
+  "category": "random",
+  "note": "random profile 20",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 4815000,
+   "basic_da": 2407500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 4515000,
+   "old_tax": 1211080,
+   "new_taxable": 4740000,
+   "new_tax": 1156480,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-132",
+  "category": "random",
+  "note": "random profile 21",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 13750000,
+   "basic_da": 6875000,
+   "hra_received": 3437500,
+   "rent_paid": 2713508,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 11483990,
+   "old_tax": 3893220,
+   "new_taxable": 13675000,
+   "new_tax": 4535830,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-133",
+  "category": "random",
+  "note": "random profile 22",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 16250000,
+   "basic_da": 8125000,
+   "hra_received": 4062500,
+   "rent_paid": 5812125,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 11952500,
+   "old_tax": 4049360,
+   "new_taxable": 16175000,
+   "new_tax": 5432830,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-134",
+  "category": "random",
+  "note": "random profile 23",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 1089000,
+   "basic_da": 544500,
+   "hra_received": 272250,
+   "rent_paid": 387552,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 551750,
+   "old_tax": 21160,
+   "new_taxable": 1014000,
+   "new_tax": 54180,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-135",
+  "category": "random",
+  "note": "random profile 24",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 1336000,
+   "basic_da": 534400,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 1011000,
+   "old_tax": 117830,
+   "new_taxable": 1261000,
+   "new_tax": 95890,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-136",
+  "category": "random",
+  "note": "random profile 25",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 524000,
+   "basic_da": 262000,
+   "hra_received": 131000,
+   "rent_paid": 124124,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 0,
+   "old_tax": 0,
+   "new_taxable": 449000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-137",
+  "category": "random",
+  "note": "random profile 26",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 42950000,
+   "basic_da": 21475000,
+   "hra_received": 8590000,
+   "rent_paid": 9513975,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 35343530,
+   "old_tax": 13540230,
+   "new_taxable": 42875000,
+   "new_tax": 16318250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-138",
+  "category": "random",
+  "note": "random profile 27",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 2220000,
+   "basic_da": 888000,
+   "hra_received": 355200,
+   "rent_paid": 451475,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 1564800,
+   "old_tax": 293220,
+   "new_taxable": 2145000,
+   "new_tax": 346840,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-139",
+  "category": "random",
+  "note": "random profile 28",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 11700000,
+   "basic_da": 4680000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 11530000,
+   "old_tax": 3909720,
+   "new_taxable": 11625000,
+   "new_tax": 3800290,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-140",
+  "category": "random",
+  "note": "random profile 29",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 5555000,
+   "basic_da": 2777500,
+   "hra_received": 1388750,
+   "rent_paid": 1695569,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 4294000,
+   "old_tax": 1144730,
+   "new_taxable": 5480000,
+   "new_tax": 1526100,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-141",
+  "category": "random",
+  "note": "random profile 30",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 55450000,
+   "basic_da": 27725000,
+   "hra_received": 13862500,
+   "rent_paid": 17750103,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 41437500,
+   "old_tax": 15916880,
+   "new_taxable": 55375000,
+   "new_tax": 21193250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-142",
+  "category": "random",
+  "note": "random profile 31",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 5870000,
+   "basic_da": 2348000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5580000,
+   "old_tax": 1686260,
+   "new_taxable": 5795000,
+   "new_tax": 1634200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-143",
+  "category": "random",
+  "note": "random profile 32",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 4975000,
+   "basic_da": 2487500,
+   "hra_received": 995000,
+   "rent_paid": 1440940,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 3555000,
+   "old_tax": 914160,
+   "new_taxable": 4900000,
+   "new_tax": 1206400,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-144",
+  "category": "random",
+  "note": "random profile 33",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 1855000,
+   "basic_da": 927500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 1430000,
+   "old_tax": 251160,
+   "new_taxable": 1780000,
+   "new_tax": 232960,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-145",
+  "category": "random",
+  "note": "random profile 34",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 1178000,
+   "basic_da": 471200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1013000,
+   "old_tax": 121060,
+   "new_taxable": 1103000,
+   "new_tax": 68070,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-146",
+  "category": "random",
+  "note": "random profile 35",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 2290000,
+   "basic_da": 1145000,
+   "hra_received": 572500,
+   "rent_paid": 440849,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1798650,
+   "old_tax": 363580,
+   "new_taxable": 2215000,
+   "new_tax": 368680,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-147",
+  "category": "random",
+  "note": "random profile 36",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 5405000,
+   "basic_da": 2162000,
+   "hra_received": 864800,
+   "rent_paid": 898277,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 4337920,
+   "old_tax": 1158430,
+   "new_taxable": 5330000,
+   "new_tax": 1474620,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-148",
+  "category": "random",
+  "note": "random profile 37",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 475000,
+   "basic_da": 190000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 125000,
+   "old_tax": 0,
+   "new_taxable": 400000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-149",
+  "category": "random",
+  "note": "random profile 38",
+  "input": {
+   "fy": "2024-25",
+   "age": 33,
+   "gross_salary": 48750000,
+   "basic_da": 24375000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 48425000,
+   "old_tax": 18642000,
+   "new_taxable": 48675000,
+   "new_tax": 18580250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-150",
+  "category": "random",
+  "note": "random profile 39",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 48200000,
+   "basic_da": 19280000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 47785000,
+   "old_tax": 18389150,
+   "new_taxable": 48125000,
+   "new_tax": 18365750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-151",
+  "category": "random",
+  "note": "random profile 40",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 33650000,
+   "basic_da": 16825000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 33440000,
+   "old_tax": 12797850,
+   "new_taxable": 33575000,
+   "new_tax": 12691250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-152",
+  "category": "random",
+  "note": "random profile 41",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 4170000,
+   "basic_da": 1668000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 3645000,
+   "old_tax": 939640,
+   "new_taxable": 4095000,
+   "new_tax": 955240,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-153",
+  "category": "random",
+  "note": "random profile 42",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 955000,
+   "basic_da": 382000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 665000,
+   "old_tax": 34320,
+   "new_taxable": 880000,
+   "new_tax": 39520,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-154",
+  "category": "random",
+  "note": "random profile 43",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 633000,
+   "basic_da": 253200,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 383000,
+   "old_tax": 0,
+   "new_taxable": 558000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-155",
+  "category": "random",
+  "note": "random profile 44",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 26550000,
+   "basic_da": 13275000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 26160000,
+   "old_tax": 9958650,
+   "new_taxable": 26475000,
+   "new_tax": 9922250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-156",
+  "category": "random",
+  "note": "random profile 45",
+  "input": {
+   "fy": "2024-25",
+   "age": 33,
+   "gross_salary": 57400000,
+   "basic_da": 28700000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 56975000,
+   "old_tax": 24086240,
+   "new_taxable": 57325000,
+   "new_tax": 21953750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-157",
+  "category": "random",
+  "note": "random profile 46",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 2300000,
+   "basic_da": 1150000,
+   "hra_received": 575000,
+   "rent_paid": 794549,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 1440000,
+   "old_tax": 254280,
+   "new_taxable": 2225000,
+   "new_tax": 371800,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-158",
+  "category": "random",
+  "note": "random profile 47",
+  "input": {
+   "fy": "2024-25",
+   "age": 33,
+   "gross_salary": 58650000,
+   "basic_da": 23460000,
+   "hra_received": 11730000,
+   "rent_paid": 15085573,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 49201000,
+   "old_tax": 18944640,
+   "new_taxable": 58575000,
+   "new_tax": 22441250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-159",
+  "category": "random",
+  "note": "random profile 48",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 542000,
+   "basic_da": 216800,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 242000,
+   "old_tax": 0,
+   "new_taxable": 467000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-160",
+  "category": "random",
+  "note": "random profile 49",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 1022000,
+   "basic_da": 408800,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 747000,
+   "old_tax": 61780,
+   "new_taxable": 947000,
+   "new_tax": 46490,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-161",
+  "category": "random",
+  "note": "random profile 50",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 2260000,
+   "basic_da": 904000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 2035000,
+   "old_tax": 439920,
+   "new_taxable": 2185000,
+   "new_tax": 359320,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-162",
+  "category": "random",
+  "note": "random profile 51",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 569000,
+   "basic_da": 227600,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 324000,
+   "old_tax": 0,
+   "new_taxable": 494000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-163",
+  "category": "random",
+  "note": "random profile 52",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 1750000,
+   "basic_da": 700000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 1485000,
+   "old_tax": 265720,
+   "new_taxable": 1675000,
+   "new_tax": 200200,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-164",
+  "category": "random",
+  "note": "random profile 53",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 55400000,
+   "basic_da": 22160000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 55255000,
+   "old_tax": 23351050,
+   "new_taxable": 55325000,
+   "new_tax": 21173750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-165",
+  "category": "random",
+  "note": "random profile 54",
+  "input": {
+   "fy": "2024-25",
+   "age": 33,
+   "gross_salary": 38150000,
+   "basic_da": 19075000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 37900000,
+   "old_tax": 14537250,
+   "new_taxable": 38075000,
+   "new_tax": 14446250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-166",
+  "category": "random",
+  "note": "random profile 55",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 24600000,
+   "basic_da": 12300000,
+   "hra_received": 4920000,
+   "rent_paid": 7276340,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 19315000,
+   "old_tax": 6702980,
+   "new_taxable": 24525000,
+   "new_tax": 9161750,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-167",
+  "category": "random",
+  "note": "random profile 56",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 37250000,
+   "basic_da": 14900000,
+   "hra_received": 7450000,
+   "rent_paid": 7133161,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 31216840,
+   "old_tax": 11927570,
+   "new_taxable": 37175000,
+   "new_tax": 14095250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-168",
+  "category": "random",
+  "note": "random profile 57",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 30600000,
+   "basic_da": 15300000,
+   "hra_received": 6120000,
+   "rent_paid": 4269855,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 27735150,
+   "old_tax": 10572960,
+   "new_taxable": 30525000,
+   "new_tax": 11501750,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-169",
+  "category": "random",
+  "note": "random profile 58",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 1329000,
+   "basic_da": 664500,
+   "hra_received": 265800,
+   "rent_paid": 421168,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 638200,
+   "old_tax": 41750,
+   "new_taxable": 1254000,
+   "new_tax": 94430,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-170",
+  "category": "random",
+  "note": "random profile 59",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 4080000,
+   "basic_da": 2040000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 3630000,
+   "old_tax": 937560,
+   "new_taxable": 4005000,
+   "new_tax": 927160,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-171",
+  "category": "random",
+  "note": "random profile 60",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 1459000,
+   "basic_da": 583600,
+   "hra_received": 291800,
+   "rent_paid": 385503,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1035560,
+   "old_tax": 125490,
+   "new_taxable": 1384000,
+   "new_tax": 121470,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-172",
+  "category": "random",
+  "note": "random profile 61",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 3155000,
+   "basic_da": 1262000,
+   "hra_received": 504800,
+   "rent_paid": 654477,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 2325200,
+   "old_tax": 530460,
+   "new_taxable": 3080000,
+   "new_tax": 638560,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-173",
+  "category": "random",
+  "note": "random profile 62",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 5910000,
+   "basic_da": 2364000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5675000,
+   "old_tax": 1733160,
+   "new_taxable": 5835000,
+   "new_tax": 1647930,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-174",
+  "category": "random",
+  "note": "random profile 63",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 4570000,
+   "basic_da": 2285000,
+   "hra_received": 1142500,
+   "rent_paid": 1781587,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 3181000,
+   "old_tax": 797470,
+   "new_taxable": 4495000,
+   "new_tax": 1080040,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-175",
+  "category": "random",
+  "note": "random profile 64",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 710000,
+   "basic_da": 355000,
+   "hra_received": 177500,
+   "rent_paid": 165365,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 360140,
+   "old_tax": 0,
+   "new_taxable": 635000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-176",
+  "category": "random",
+  "note": "random profile 65",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 5290000,
+   "basic_da": 2116000,
+   "hra_received": 1058000,
+   "rent_paid": 1064115,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 4187490,
+   "old_tax": 1111500,
+   "new_taxable": 5215000,
+   "new_tax": 1435150,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-177",
+  "category": "random",
+  "note": "random profile 66",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 41650000,
+   "basic_da": 20825000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 41600000,
+   "old_tax": 15980250,
+   "new_taxable": 41575000,
+   "new_tax": 15811250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-178",
+  "category": "random",
+  "note": "random profile 67",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 25500000,
+   "basic_da": 12750000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 25200000,
+   "old_tax": 9584250,
+   "new_taxable": 25425000,
+   "new_tax": 9512750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-179",
+  "category": "random",
+  "note": "random profile 68",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 2720000,
+   "basic_da": 1088000,
+   "hra_received": 435200,
+   "rent_paid": 604667,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 2169800,
+   "old_tax": 479380,
+   "new_taxable": 2645000,
+   "new_tax": 502840,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-180",
+  "category": "random",
+  "note": "random profile 69",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 385000,
+   "basic_da": 154000,
+   "hra_received": 61600,
+   "rent_paid": 40509,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 0,
+   "old_tax": 0,
+   "new_taxable": 310000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-181",
+  "category": "random",
+  "note": "random profile 70",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 20100000,
+   "basic_da": 10050000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 19825000,
+   "old_tax": 6888960,
+   "new_taxable": 20025000,
+   "new_tax": 6831240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-182",
+  "category": "random",
+  "note": "random profile 71",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 3485000,
+   "basic_da": 1742500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 3085000,
+   "old_tax": 767520,
+   "new_taxable": 3410000,
+   "new_tax": 741520,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-183",
+  "category": "random",
+  "note": "random profile 72",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 2225000,
+   "basic_da": 890000,
+   "hra_received": 356000,
+   "rent_paid": 472066,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1584000,
+   "old_tax": 299210,
+   "new_taxable": 2150000,
+   "new_tax": 348400,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-184",
+  "category": "random",
+  "note": "random profile 73",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 4640000,
+   "basic_da": 2320000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 4505000,
+   "old_tax": 1210560,
+   "new_taxable": 4565000,
+   "new_tax": 1101880,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-185",
+  "category": "random",
+  "note": "random profile 74",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 989000,
+   "basic_da": 395600,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 804000,
+   "old_tax": 76230,
+   "new_taxable": 914000,
+   "new_tax": 43060,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-186",
+  "category": "random",
+  "note": "random profile 75",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 2505000,
+   "basic_da": 1252500,
+   "hra_received": 626250,
+   "rent_paid": 719010,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1789000,
+   "old_tax": 360570,
+   "new_taxable": 2430000,
+   "new_tax": 435760,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-187",
+  "category": "random",
+  "note": "random profile 76",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 3360000,
+   "basic_da": 1344000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 3015000,
+   "old_tax": 745680,
+   "new_taxable": 3285000,
+   "new_tax": 702520,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-188",
+  "category": "random",
+  "note": "random profile 77",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 625000,
+   "basic_da": 250000,
+   "hra_received": 125000,
+   "rent_paid": 132213,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 130000,
+   "old_tax": 0,
+   "new_taxable": 550000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-189",
+  "category": "random",
+  "note": "random profile 78",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 57650000,
+   "basic_da": 23060000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 57485000,
+   "old_tax": 24304240,
+   "new_taxable": 57575000,
+   "new_tax": 22051250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-190",
+  "category": "random",
+  "note": "random profile 79",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 491000,
+   "basic_da": 245500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 216000,
+   "old_tax": 0,
+   "new_taxable": 416000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-191",
+  "category": "random",
+  "note": "random profile 80",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 35000000,
+   "basic_da": 14000000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 34775000,
+   "old_tax": 13318500,
+   "new_taxable": 34925000,
+   "new_tax": 13217750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-192",
+  "category": "random",
+  "note": "random profile 81",
+  "input": {
+   "fy": "2024-25",
+   "age": 41,
+   "gross_salary": 1276000,
+   "basic_da": 638000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 906000,
+   "old_tax": 97450,
+   "new_taxable": 1201000,
+   "new_tax": 83410,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-193",
+  "category": "random",
+  "note": "random profile 82",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 1074000,
+   "basic_da": 429600,
+   "hra_received": 171840,
+   "rent_paid": 213132,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 50000,
+   "parents_senior": true,
+   "home_loan_interest": 250000
+  },
+  "expected": {
+   "old_taxable": 553830,
+   "old_tax": 24200,
+   "new_taxable": 999000,
+   "new_tax": 51900,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-194",
+  "category": "random",
+  "note": "random profile 83",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 20450000,
+   "basic_da": 8180000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 20060000,
+   "old_tax": 7014150,
+   "new_taxable": 20375000,
+   "new_tax": 7195240,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-195",
+  "category": "random",
+  "note": "random profile 84",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 377000,
+   "basic_da": 188500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 0,
+   "old_tax": 0,
+   "new_taxable": 302000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-196",
+  "category": "random",
+  "note": "random profile 85",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 1445000,
+   "basic_da": 578000,
+   "hra_received": 289000,
+   "rent_paid": 232719,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1020080,
+   "old_tax": 123260,
+   "new_taxable": 1370000,
+   "new_tax": 118560,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-197",
+  "category": "random",
+  "note": "random profile 86",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 5725000,
+   "basic_da": 2862500,
+   "hra_received": 1145000,
+   "rent_paid": 1561017,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 50000,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 4405000,
+   "old_tax": 1176760,
+   "new_taxable": 5650000,
+   "new_tax": 1584440,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-198",
+  "category": "random",
+  "note": "random profile 87",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 513000,
+   "basic_da": 205200,
+   "hra_received": 82080,
+   "rent_paid": 57155,
+   "metro": true,
+   "sec80c": 100000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 151370,
+   "old_tax": 0,
+   "new_taxable": 438000,
+   "new_tax": 0,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-199",
+  "category": "random",
+  "note": "random profile 88",
+  "input": {
+   "fy": "2024-25",
+   "age": 52,
+   "gross_salary": 1157000,
+   "basic_da": 578500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 150000
+  },
+  "expected": {
+   "old_taxable": 932000,
+   "old_tax": 102860,
+   "new_taxable": 1082000,
+   "new_tax": 64790,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-200",
+  "category": "random",
+  "note": "random profile 89",
+  "input": {
+   "fy": "2024-25",
+   "age": 61,
+   "gross_salary": 32350000,
+   "basic_da": 12940000,
+   "hra_received": 5176000,
+   "rent_paid": 6489659,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 27084000,
+   "old_tax": 10315760,
+   "new_taxable": 32275000,
+   "new_tax": 12184250,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-201",
+  "category": "random",
+  "note": "random profile 90",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 786000,
+   "basic_da": 393000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 661000,
+   "old_tax": 46490,
+   "new_taxable": 711000,
+   "new_tax": 11440,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-202",
+  "category": "random",
+  "note": "random profile 91",
+  "input": {
+   "fy": "2024-25",
+   "age": 25,
+   "gross_salary": 9200000,
+   "basic_da": 4600000,
+   "hra_received": 2300000,
+   "rent_paid": 1492680,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 8067320,
+   "old_tax": 2554200,
+   "new_taxable": 9125000,
+   "new_tax": 2777060,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-203",
+  "category": "random",
+  "note": "random profile 92",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 5150000,
+   "basic_da": 2060000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 25000,
+   "sec80d_parents": 20000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5030000,
+   "old_tax": 1383200,
+   "new_taxable": 5075000,
+   "new_tax": 1315600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-204",
+  "category": "random",
+  "note": "random profile 93",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 4870000,
+   "basic_da": 1948000,
+   "hra_received": 974000,
+   "rent_paid": 984450,
+   "metro": false,
+   "sec80c": 200000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 3630800,
+   "old_tax": 937810,
+   "new_taxable": 4795000,
+   "new_tax": 1173640,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-205",
+  "category": "random",
+  "note": "random profile 94",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 3940000,
+   "basic_da": 1576000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 3805000,
+   "old_tax": 992160,
+   "new_taxable": 3865000,
+   "new_tax": 883480,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-206",
+  "category": "random",
+  "note": "random profile 95",
+  "input": {
+   "fy": "2024-25",
+   "age": 82,
+   "gross_salary": 1635000,
+   "basic_da": 817500,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 15000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1495000,
+   "old_tax": 258440,
+   "new_taxable": 1560000,
+   "new_tax": 164320,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-207",
+  "category": "random",
+  "note": "random profile 96",
+  "input": {
+   "fy": "2024-25",
+   "age": 67,
+   "gross_salary": 11950000,
+   "basic_da": 4780000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": true,
+   "sec80c": 150000,
+   "sec80ccd_1b": 25000,
+   "sec80d_self": 0,
+   "sec80d_parents": 35000,
+   "parents_senior": false,
+   "home_loan_interest": 200000
+  },
+  "expected": {
+   "old_taxable": 11500000,
+   "old_tax": 3898960,
+   "new_taxable": 11875000,
+   "new_tax": 3889990,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-208",
+  "category": "random",
+  "note": "random profile 97",
+  "input": {
+   "fy": "2024-25",
+   "age": 58,
+   "gross_salary": 1401000,
+   "basic_da": 560400,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 150000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 50000,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 1151000,
+   "old_tax": 164110,
+   "new_taxable": 1326000,
+   "new_tax": 109410,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-209",
+  "category": "random",
+  "note": "random profile 98",
+  "input": {
+   "fy": "2024-25",
+   "age": 74,
+   "gross_salary": 4350000,
+   "basic_da": 1740000,
+   "hra_received": 696000,
+   "rent_paid": 549229,
+   "metro": true,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 25000,
+   "sec80d_parents": 20000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 3829770,
+   "old_tax": 997290,
+   "new_taxable": 4275000,
+   "new_tax": 1011400,
+   "recommended": "old"
+  }
+ },
+ {
+  "id": "2024-25-210",
+  "category": "random",
+  "note": "random profile 99",
+  "input": {
+   "fy": "2024-25",
+   "age": 28,
+   "gross_salary": 6850000,
+   "basic_da": 2740000,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 50000,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 40000,
+   "sec80d_parents": 35000,
+   "parents_senior": true,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 6690000,
+   "old_tax": 2081510,
+   "new_taxable": 6775000,
+   "new_tax": 1970540,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-211",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 5000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5100000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5050000,
+   "old_tax": 1417000,
+   "new_taxable": 5025000,
+   "new_tax": 1263600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-212",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 5000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5200000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5150000,
+   "old_tax": 1521000,
+   "new_taxable": 5125000,
+   "new_tax": 1367600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-213",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 5000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5500000,
+   "old_tax": 1673100,
+   "new_taxable": 5475000,
+   "new_tax": 1524380,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-214",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 5000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 6550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 6500000,
+   "old_tax": 2016300,
+   "new_taxable": 6475000,
+   "new_tax": 1867580,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-215",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 5000000+2500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 7550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 7500000,
+   "old_tax": 2359500,
+   "new_taxable": 7475000,
+   "new_tax": 2210780,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-216",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 5000000+2900000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 7950000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 7900000,
+   "old_tax": 2496780,
+   "new_taxable": 7875000,
+   "new_tax": 2348060,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-217",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 10000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10100000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10050000,
+   "old_tax": 3269500,
+   "new_taxable": 10025000,
+   "new_tax": 3103360,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-218",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 10000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10200000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10150000,
+   "old_tax": 3373500,
+   "new_taxable": 10125000,
+   "new_tax": 3207360,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-219",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 10000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10500000,
+   "old_tax": 3543150,
+   "new_taxable": 10475000,
+   "new_tax": 3387670,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-220",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 10000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 11550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 11500000,
+   "old_tax": 3901950,
+   "new_taxable": 11475000,
+   "new_tax": 3746470,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-221",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 10000000+2500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 12550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 12500000,
+   "old_tax": 4260750,
+   "new_taxable": 12475000,
+   "new_tax": 4105270,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-222",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 10000000+2900000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 12950000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 12900000,
+   "old_tax": 4404270,
+   "new_taxable": 12875000,
+   "new_tax": 4248790,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-223",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 20000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20100000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20050000,
+   "old_tax": 7003750,
+   "new_taxable": 20025000,
+   "new_tax": 6831240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-224",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 20000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20200000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20150000,
+   "old_tax": 7107750,
+   "new_taxable": 20125000,
+   "new_tax": 6935240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-225",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 20000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20500000,
+   "old_tax": 7471750,
+   "new_taxable": 20475000,
+   "new_tax": 7299240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-226",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 20000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 21550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 21500000,
+   "old_tax": 8141250,
+   "new_taxable": 21475000,
+   "new_tax": 7972250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-227",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 20000000+2500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 22550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 22500000,
+   "old_tax": 8531250,
+   "new_taxable": 22475000,
+   "new_tax": 8362250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-228",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 20000000+2900000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 22950000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 22900000,
+   "old_tax": 8687250,
+   "new_taxable": 22875000,
+   "new_tax": 8518250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-229",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 50000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 50100000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 50050000,
+   "old_tax": 19308250,
+   "new_taxable": 50025000,
+   "new_tax": 19106750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-230",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 50000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 50200000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 50150000,
+   "old_tax": 19412250,
+   "new_taxable": 50125000,
+   "new_tax": 19145750,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-231",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 50000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 50550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 50500000,
+   "old_tax": 19776250,
+   "new_taxable": 50475000,
+   "new_tax": 19282250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-232",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 50000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 51550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 51500000,
+   "old_tax": 20816250,
+   "new_taxable": 51475000,
+   "new_tax": 19672250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-233",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 50000000+2500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 52550000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 52500000,
+   "old_tax": 21856250,
+   "new_taxable": 52475000,
+   "new_tax": 20062250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-234",
+  "category": "edge-old",
+  "note": "old-regime surcharge relief zone 50000000+2900000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 52950000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 52900000,
+   "old_tax": 22272250,
+   "new_taxable": 52875000,
+   "new_tax": 20218250,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-235",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 5000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5125000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5075000,
+   "old_tax": 1443000,
+   "new_taxable": 5050000,
+   "new_tax": 1289600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-236",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 5000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5225000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5175000,
+   "old_tax": 1547000,
+   "new_taxable": 5150000,
+   "new_tax": 1393600,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-237",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 5000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 5575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 5525000,
+   "old_tax": 1681680,
+   "new_taxable": 5500000,
+   "new_tax": 1532960,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-238",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 5000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 6575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 6525000,
+   "old_tax": 2024880,
+   "new_taxable": 6500000,
+   "new_tax": 1876160,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-239",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 10000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10125000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10075000,
+   "old_tax": 3295500,
+   "new_taxable": 10050000,
+   "new_tax": 3129360,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-240",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 10000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10225000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10175000,
+   "old_tax": 3399500,
+   "new_taxable": 10150000,
+   "new_tax": 3233360,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-241",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 10000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 10575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 10525000,
+   "old_tax": 3552120,
+   "new_taxable": 10500000,
+   "new_tax": 3396640,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-242",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 10000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 11575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 11525000,
+   "old_tax": 3910920,
+   "new_taxable": 11500000,
+   "new_tax": 3755440,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-243",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 20000000+50000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20125000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20075000,
+   "old_tax": 7029750,
+   "new_taxable": 20050000,
+   "new_tax": 6857240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-244",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 20000000+150000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20225000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20175000,
+   "old_tax": 7133750,
+   "new_taxable": 20150000,
+   "new_tax": 6961240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-245",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 20000000+500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 20575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 20525000,
+   "old_tax": 7497750,
+   "new_taxable": 20500000,
+   "new_tax": 7325240,
+   "recommended": "new"
+  }
+ },
+ {
+  "id": "2024-25-246",
+  "category": "edge-new",
+  "note": "new-regime surcharge relief zone 20000000+1500000",
+  "input": {
+   "fy": "2024-25",
+   "age": 30,
+   "gross_salary": 21575000,
+   "basic_da": 0,
+   "hra_received": 0,
+   "rent_paid": 0,
+   "metro": false,
+   "sec80c": 0,
+   "sec80ccd_1b": 0,
+   "sec80d_self": 0,
+   "sec80d_parents": 0,
+   "parents_senior": false,
+   "home_loan_interest": 0
+  },
+  "expected": {
+   "old_taxable": 21525000,
+   "old_tax": 8151000,
+   "new_taxable": 21500000,
+   "new_tax": 7982000,
+   "recommended": "new"
+  }
+ }
+]

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.118,
+ "input_tokens": 2553,
+ "output_tokens": 667,
+ "prompt_sha": "c1d1d49e9d25cff9af3d472c",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 500000,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 550000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income (Taxable Income)\",\n    \"amount\": 500000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Total Income\",\n    \"amount\": 12500,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -12500,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 475000,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 550000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income (Taxable Income)\",\n    \"amount\": 475000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Total Income\",\n    \"amount\": 8750,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -8750,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Both the old and new regimes result in zero tax liability due to available deductions and Section 87A rebates. The new regime is recommended as the default option because it provides a higher standard deduction (Rs 75,000 vs Rs 50,000) and a higher Section 87A rebate threshold (up to Rs 7,00,000 total income).\"\n}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.051,
+ "input_tokens": 751,
+ "output_tokens": 249,
+ "prompt_sha": "1f067e5fe0767f1e888e6ce0",
+ "text": "{\n  \"fy\": null,\n  \"age\": 45,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 800000,\n    \"per\": \"year\",\n    \"kind\": \"unspecified\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"cities\": [],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [\n    \"User stated both 'senior citizen' and '45 years old'.\"\n  ],\n  \"llm_question\": \"Are you 45 years old or a senior citizen? Please clarify your age category.\"\n}"
+}

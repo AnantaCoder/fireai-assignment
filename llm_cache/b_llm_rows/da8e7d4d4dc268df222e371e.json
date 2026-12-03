@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.37,
+ "input_tokens": 4840,
+ "output_tokens": 193,
+ "prompt_sha": "da8e7d4d4dc268df222e371e",
+ "text": "[\n  {\n    \"row\": 322,\n    \"problems\": [\n      \"h\"\n    ],\n    \"reason\": \"closed_date ('2023-08-27T13:19:32.000') is earlier than created_date ('2023-09-19T08:10:30.000')\"\n  },\n  {\n    \"row\": 331,\n    \"problems\": [\n      \"h\"\n    ],\n    \"reason\": \"closed_date ('2023-08-23T05:50:58.000') is earlier than created_date ('2023-09-20T19:42:42.000')\"\n  }\n]"
+}

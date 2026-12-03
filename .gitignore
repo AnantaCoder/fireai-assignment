@@ -1,0 +1,19 @@
+# Secrets: the real API key lives here (see .env.example)
+.env
+
+# Python / tooling
+__pycache__/
+*.pyc
+.pytest_cache/
+.venv/
+venv/
+*.tmp
+
+# Large raw downloads (the committed sample project_b/data/sample_2023.csv.gz is what the code reads)
+project_b/data/raw/
+
+# Personal study material, not part of the submission
+DEFENSE.md
+practice/
+workflow_map/
+*.pdf

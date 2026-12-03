@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.323,
+ "input_tokens": 951,
+ "output_tokens": 385,
+ "prompt_sha": "325e478ac6e4d9fa9cc2624c",
+ "text": "[\n  {\"row\": 126, \"personal_data\": true, \"evidence\": \"John Diaz\"},\n  {\"row\": 137, \"personal_data\": true, \"evidence\": \"Olga Khan\"},\n  {\"row\": 235, \"personal_data\": true, \"evidence\": \"Maria Cohen\"},\n  {\"row\": 241, \"personal_data\": true, \"evidence\": \"David Gonzalez\"},\n  {\"row\": 417, \"personal_data\": true, \"evidence\": \"Priya Ali\"},\n  {\"row\": 446, \"personal_data\": true, \"evidence\": \"Aisha Kim\"},\n  {\"row\": 555, \"personal_data\": true, \"evidence\": \"Wei Chen\"},\n  {\"row\": 976, \"personal_data\": true, \"evidence\": \"Priya Patel\"},\n  {\"row\": 1098, \"personal_data\": true, \"evidence\": \"Luis O'Brien\"},\n  {\"row\": 1167, \"personal_data\": true, \"evidence\": \"Olga Diaz\"},\n  {\"row\": 1342, \"personal_data\": true, \"evidence\": \"Fatima Gonzalez\"},\n  {\"row\": 1355, \"personal_data\": true, \"evidence\": \"Aisha Ivanova\"},\n  {\"row\": 1517, \"personal_data\": true, \"evidence\": \"Aisha O'Brien\"},\n  {\"row\": 1654, \"personal_data\": true, \"evidence\": \"David Chen\"},\n  {\"row\": 1791, \"personal_data\": true, \"evidence\": \"Maria O'Brien\"}\n]"
+}

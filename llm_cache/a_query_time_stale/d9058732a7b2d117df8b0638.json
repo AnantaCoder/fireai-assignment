@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.201,
+ "input_tokens": 2569,
+ "output_tokens": 682,
+ "prompt_sha": "d9058732a7b2d117df8b0638",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 950000,\n  \"total_tax\": 103220,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1200000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"HRA Exemption\",\n    \"amount\": -200000,\n    \"clause\": \"[S10-13A]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 950000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 99250,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 3970,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 103220,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1125000,\n  \"total_tax\": 67600,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1200000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1125000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 65000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 2600,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 67600,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new tax regime results in a lower tax liability (Rs 67,600) compared to the old regime (Rs 103,220) due to a higher standard deduction and lower slab rates.\"\n}"
+}

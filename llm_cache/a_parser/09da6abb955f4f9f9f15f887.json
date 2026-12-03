@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.146,
+ "input_tokens": 760,
+ "output_tokens": 261,
+ "prompt_sha": "09da6abb955f4f9f9f15f887",
+ "text": "{\n  \"fy\": null,\n  \"age\": 26,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 950000,\n    \"per\": \"year\",\n    \"kind\": \"ctc\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": null,\n  \"hra_received\": null,\n  \"rent_paid\": null,\n  \"cities\": [\n    \"Pune\"\n  ],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": \"Which tax regime (old or new) would you like to opt for, and do you have any deductions like 80C, 80D, or HRA to claim under the old regime?\"\n}"
+}

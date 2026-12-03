@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.145,
+ "input_tokens": 765,
+ "output_tokens": 224,
+ "prompt_sha": "bde060a1532002c6a6c55b9d",
+ "text": "{\"fy\": null, \"age\": 31, \"age_category\": null, \"salary\": {\"amount\": 1400000, \"per\": \"year\", \"kind\": \"unspecified\"}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": {\"amount\": 15000, \"per\": \"month\"}, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": null, \"sec80d_parents\": null, \"parents_senior\": null, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [], \"contradictions\": [\"I don't pay any rent, I stay in my own house.\", \"Rent is 15k per month.\"], \"llm_question\": \"Do you pay rent of 15k per month or do you stay in your own house without paying rent?\"}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.305,
+ "input_tokens": 2557,
+ "output_tokens": 710,
+ "prompt_sha": "a7c0f47736db84145a01d72c",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 815000,\n  \"total_tax\": 78520,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Deduction under Section 80D (Self)\",\n    \"amount\": -35000,\n    \"clause\": \"[S80D]\"\n   },\n   {\n    \"label\": \"Total Income\",\n    \"amount\": 815000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 75500,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 3020,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 78520,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 825000,\n  \"total_tax\": 39000,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income\",\n    \"amount\": 825000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 37500,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 1500,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Total Tax Payable\",\n    \"amount\": 39000,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime yields a lower total tax liability (Rs. 39,000) compared to the old regime (Rs. 78,520). Under the new regime, the taxpayer gets a higher standard deduction of Rs. 75,000 and lower tax slab rates, which more than offsets the loss of Chapter VI-A deductions for health insurance.\"\n}"
+}

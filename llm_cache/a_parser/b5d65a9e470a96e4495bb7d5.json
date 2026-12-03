@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.11,
+ "input_tokens": 770,
+ "output_tokens": 192,
+ "prompt_sha": "b5d65a9e470a96e4495bb7d5",
+ "text": "{\"fy\": null, \"age\": null, \"age_category\": null, \"salary\": {\"amount\": 850000, \"per\": \"year\", \"kind\": \"unspecified\"}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": null, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": 30000, \"sec80d_parents\": null, \"parents_senior\": true, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [], \"contradictions\": [], \"llm_question\": \"Should the 30,000 mediclaim be split between self and parents, or is it claimed entirely under one head?\"}"
+}

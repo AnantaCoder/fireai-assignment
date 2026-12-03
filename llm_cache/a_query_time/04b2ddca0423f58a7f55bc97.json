@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.254,
+ "input_tokens": 2577,
+ "output_tokens": 663,
+ "prompt_sha": "04b2ddca0423f58a7f55bc97",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 0,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 40000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -40000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 0,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Total Income\",\n    \"amount\": 0,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Section 87A\",\n    \"amount\": 0,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 0,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 40000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -40000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 0,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Total Income\",\n    \"amount\": 0,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Section 87A\",\n    \"amount\": 0,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Under both the old and new regimes, the standard deduction completely offsets the gross salary of Rs 40,000, resulting in a taxable income of Rs 0 and zero tax liability. The new regime is the default option.\"\n}"
+}

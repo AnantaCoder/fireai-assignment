@@ -1,0 +1,1953 @@
+{
+ "2024-25": {
+  "rules": {
+   "n": 246,
+   "exact": 246,
+   "traced": 246,
+   "cited": 246,
+   "wrong_ids": [],
+   "deterministic": "yes (3 inputs x 10: 1 distinct answer each)",
+   "latency_ms_p50": 0.34730000061244937,
+   "latency_ms_p95": 0.7193999990704469,
+   "cost_per_1000_usd": 0.0
+  },
+  "llm_query": {
+   "n": 40,
+   "not_recorded": 0,
+   "exact": 10,
+   "traced": 12,
+   "cited": 38,
+   "wrong": [
+    {
+     "id": "2024-25-077",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1200001,
+       "total_tax": 179400
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 145600
+      }
+     }
+    },
+    {
+     "id": "2024-25-089",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1325000,
+      "new_tax": 109200,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1350000,
+       "total_tax": 226200
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 119600
+      }
+     }
+    },
+    {
+     "id": "2024-25-110",
+     "category": "combo",
+     "expected": {
+      "old_taxable": 1595000,
+      "old_tax": 302640,
+      "new_taxable": 2425000,
+      "new_tax": 434200,
+      "recommended": "old"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1825000,
+       "total_tax": 349440
+      },
+      "new": {
+       "taxable_income": 2425000,
+       "total_tax": 483600
+      }
+     }
+    },
+    {
+     "id": "2024-25-073",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 825000,
+      "old_tax": 80600,
+      "new_taxable": 825000,
+      "new_tax": 33800,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 810000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 46800
+      }
+     }
+    },
+    {
+     "id": "2024-25-107",
+     "category": "floor",
+     "expected": {
+      "old_taxable": 0,
+      "old_tax": 0,
+      "new_taxable": 225000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 250000,
+       "total_tax": 0
+      },
+      "new": {
+       "taxable_income": 225000,
+       "total_tax": 0
+      }
+     }
+    },
+    {
+     "id": "2024-25-097",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1050000,
+      "old_tax": 132600,
+      "new_taxable": 1125000,
+      "new_tax": 71500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1050000,
+       "total_tax": 137800
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 65000
+      }
+     }
+    },
+    {
+     "id": "2024-25-111",
+     "category": "random",
+     "expected": {
+      "old_taxable": 987000,
+      "old_tax": 114300,
+      "new_taxable": 1187000,
+      "new_tax": 81170,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 955000,
+       "total_tax": 105820
+      },
+      "new": {
+       "taxable_income": 1187000,
+       "total_tax": 78000
+      }
+     }
+    },
+    {
+     "id": "2024-25-078",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1300000,
+       "total_tax": 210600
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 145600
+      }
+     }
+    },
+    {
+     "id": "2024-25-090",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1325000,
+      "new_tax": 109200,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1350000,
+       "total_tax": 226200
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 124800
+      }
+     }
+    },
+    {
+     "id": "2024-25-074",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 810000,
+      "old_tax": 74880,
+      "new_taxable": 825000,
+      "new_tax": 33800,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 810000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 39000
+      }
+     }
+    },
+    {
+     "id": "2024-25-098",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1010000,
+      "old_tax": 120120,
+      "new_taxable": 1125000,
+      "new_tax": 71500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1050000,
+       "total_tax": 135200
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 67600
+      }
+     }
+    },
+    {
+     "id": "2024-25-112",
+     "category": "random",
+     "expected": {
+      "old_taxable": 39560000,
+      "old_tax": 15184650,
+      "new_taxable": 39725000,
+      "new_tax": 15089750,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 39585000,
+       "total_tax": 13322140
+      },
+      "new": {
+       "taxable_income": 39725000,
+       "total_tax": 12876720
+      }
+     }
+    },
+    {
+     "id": "2024-25-079",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1350000,
+       "total_tax": 221260
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 137800
+      }
+     }
+    },
+    {
+     "id": "2024-25-091",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1275000,
+      "old_tax": 202800,
+      "new_taxable": 1325000,
+      "new_tax": 109200,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1275000,
+       "total_tax": 204360
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 119600
+      }
+     }
+    },
+    {
+     "id": "2024-25-075",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 810000,
+      "old_tax": 74880,
+      "new_taxable": 825000,
+      "new_tax": 33800,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 815000,
+       "total_tax": 78520
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 39000
+      }
+     }
+    },
+    {
+     "id": "2024-25-003",
+     "category": "edge-new",
+     "expected": {
+      "old_taxable": 325010,
+      "old_tax": 0,
+      "new_taxable": 300010,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 325010,
+       "total_tax": 0
+      },
+      "new": {
+       "taxable_income": 300000,
+       "total_tax": 0
+      }
+     }
+    },
+    {
+     "id": "2024-25-099",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1200000,
+      "old_tax": 179400,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1270000,
+       "total_tax": 210600
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 135200
+      }
+     }
+    },
+    {
+     "id": "2024-25-113",
+     "category": "random",
+     "expected": {
+      "old_taxable": 18500000,
+      "old_tax": 6410560,
+      "new_taxable": 18625000,
+      "new_tax": 6311890,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 18450000,
+       "total_tax": 6177600
+      },
+      "new": {
+       "taxable_income": 18625000,
+       "total_tax": 6100800
+      }
+     }
+    },
+    {
+     "id": "2024-25-080",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1300000,
+       "total_tax": 221260
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 145600
+      }
+     }
+    },
+    {
+     "id": "2024-25-092",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1275000,
+      "old_tax": 202800,
+      "new_taxable": 1325000,
+      "new_tax": 109200,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1285000,
+       "total_tax": 210600
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 122200
+      }
+     }
+    },
+    {
+     "id": "2024-25-076",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 810000,
+      "old_tax": 64480,
+      "new_taxable": 825000,
+      "new_tax": 33800,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 810000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 39000
+      }
+     }
+    },
+    {
+     "id": "2024-25-100",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1150000,
+      "old_tax": 163800,
+      "new_taxable": 1125000,
+      "new_tax": 71500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1150000,
+       "total_tax": 179400
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 83200
+      }
+     }
+    },
+    {
+     "id": "2024-25-114",
+     "category": "random",
+     "expected": {
+      "old_taxable": 713000,
+      "old_tax": 57300,
+      "new_taxable": 1058000,
+      "new_tax": 61050,
+      "recommended": "old"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 703200,
+       "total_tax": 57160
+      },
+      "new": {
+       "taxable_income": 1058000,
+       "total_tax": 75400
+      }
+     }
+    },
+    {
+     "id": "2024-25-081",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1400000,
+      "old_tax": 241800,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1450000,
+       "total_tax": 243750
+      },
+      "new": {
+       "taxable_income": 1425001,
+       "total_tax": 145600
+      }
+     }
+    },
+    {
+     "id": "2024-25-093",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1250000,
+      "old_tax": 192400,
+      "new_taxable": 1325000,
+      "new_tax": 109200,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1250000,
+       "total_tax": 202800
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 119600
+      }
+     }
+    },
+    {
+     "id": "2024-25-005",
+     "category": "edge-new",
+     "expected": {
+      "old_taxable": 724990,
+      "old_tax": 59800,
+      "new_taxable": 699990,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 724990,
+       "total_tax": 59370
+      },
+      "new": {
+       "taxable_income": 699990,
+       "total_tax": 0
+      }
+     }
+    },
+    {
+     "id": "2024-25-101",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1150000,
+      "old_tax": 163800,
+      "new_taxable": 1125000,
+      "new_tax": 71500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1150000,
+       "total_tax": 174200
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 78000
+      }
+     }
+    },
+    {
+     "id": "2024-25-115",
+     "category": "random",
+     "expected": {
+      "old_taxable": 1689000,
+      "old_tax": 318970,
+      "new_taxable": 2630000,
+      "new_tax": 498160,
+      "recommended": "old"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 2042000,
+       "total_tax": 444080
+      },
+      "new": {
+       "taxable_income": 2630000,
+       "total_tax": 595400
+      }
+     }
+    },
+    {
+     "id": "2024-25-082",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1400000,
+      "old_tax": 241800,
+      "new_taxable": 1425000,
+      "new_tax": 130000,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1450000,
+       "total_tax": 243360
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 182000
+      }
+     }
+    },
+    {
+     "id": "2024-25-094",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1290000,
+      "old_tax": 204880,
+      "new_taxable": 1325000,
+      "new_tax": 109200,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1280000,
+       "total_tax": 204360
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 114400
+      }
+     }
+    }
+   ],
+   "unparseable": 0,
+   "determinism": [
+    {
+     "id": "2024-25-077",
+     "runs": 10,
+     "distinct": 9,
+     "correct_runs": 0
+    },
+    {
+     "id": "2024-25-089",
+     "runs": 10,
+     "distinct": 7,
+     "correct_runs": 0
+    },
+    {
+     "id": "2024-25-110",
+     "runs": 10,
+     "distinct": 7,
+     "correct_runs": 0
+    }
+   ],
+   "latency_s_p50": 2.472,
+   "latency_s_p95": 3.125,
+   "cost_per_1000_usd": 2.7782025000000004,
+   "tokens_note": "list-price estimate; actual spend on free tier is $0"
+  },
+  "compiled_raw": {
+   "n": 246,
+   "exact": 183,
+   "traced": 32,
+   "cited": 246,
+   "wrong_ids": [
+    "2024-25-027",
+    "2024-25-028",
+    "2024-25-029",
+    "2024-25-030",
+    "2024-25-031",
+    "2024-25-032",
+    "2024-25-033",
+    "2024-25-034",
+    "2024-25-035",
+    "2024-25-036",
+    "2024-25-051",
+    "2024-25-054",
+    "2024-25-057",
+    "2024-25-088",
+    "2024-25-115",
+    "2024-25-118",
+    "2024-25-119",
+    "2024-25-120",
+    "2024-25-121",
+    "2024-25-122",
+    "2024-25-133",
+    "2024-25-135",
+    "2024-25-142",
+    "2024-25-147",
+    "2024-25-149",
+    "2024-25-150",
+    "2024-25-156",
+    "2024-25-164",
+    "2024-25-166",
+    "2024-25-170",
+    "2024-25-181",
+    "2024-25-187",
+    "2024-25-189",
+    "2024-25-190",
+    "2024-25-192",
+    "2024-25-193",
+    "2024-25-194",
+    "2024-25-203",
+    "2024-25-206",
+    "2024-25-211",
+    "2024-25-212",
+    "2024-25-217",
+    "2024-25-218",
+    "2024-25-219",
+    "2024-25-223",
+    "2024-25-224",
+    "2024-25-225",
+    "2024-25-226",
+    "2024-25-229",
+    "2024-25-230",
+    "2024-25-231",
+    "2024-25-232",
+    "2024-25-233",
+    "2024-25-234",
+    "2024-25-235",
+    "2024-25-236",
+    "2024-25-239",
+    "2024-25-240",
+    "2024-25-241",
+    "2024-25-243",
+    "2024-25-244",
+    "2024-25-245",
+    "2024-25-246"
+   ],
+   "crashes": 0,
+   "deterministic": "yes (3 inputs x 10)",
+   "latency_ms_p50": 0.04980000085197389,
+   "latency_ms_p95": 0.07899999945948366,
+   "cost_per_1000_usd": 0.0
+  },
+  "compiled": {
+   "n": 246,
+   "exact": 246,
+   "traced": 32,
+   "cited": 246,
+   "wrong_ids": [],
+   "crashes": 0,
+   "deterministic": "yes (3 inputs x 10)",
+   "latency_ms_p50": 0.056400000175926834,
+   "latency_ms_p95": 0.0853000001370674,
+   "cost_per_1000_usd": 0.0
+  }
+ },
+ "2025-26": {
+  "rules": {
+   "n": 210,
+   "exact": 210,
+   "traced": 210,
+   "cited": 210,
+   "wrong_ids": [],
+   "deterministic": "yes (3 inputs x 10: 1 distinct answer each)",
+   "latency_ms_p50": 0.23925000004965113,
+   "latency_ms_p95": 0.4248000004736241,
+   "cost_per_1000_usd": 0.0
+  },
+  "llm_query": {
+   "n": 40,
+   "not_recorded": 0,
+   "exact": 11,
+   "traced": 12,
+   "cited": 39,
+   "wrong": [
+    {
+     "id": "2025-26-081",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1350000,
+       "total_tax": 226200
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 137800
+      }
+     }
+    },
+    {
+     "id": "2025-26-093",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1325000,
+      "new_tax": 81900,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1350000,
+       "total_tax": 234000
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 104000
+      }
+     }
+    },
+    {
+     "id": "2025-26-114",
+     "category": "combo",
+     "expected": {
+      "old_taxable": 1595000,
+      "old_tax": 302640,
+      "new_taxable": 2425000,
+      "new_tax": 319800,
+      "recommended": "old"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1525000,
+       "total_tax": 275340
+      },
+      "new": {
+       "taxable_income": 2425000,
+       "total_tax": 371800
+      }
+     }
+    },
+    {
+     "id": "2025-26-077",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 825000,
+      "old_tax": 80600,
+      "new_taxable": 825000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 810000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 44720
+      }
+     }
+    },
+    {
+     "id": "2025-26-101",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1050000,
+      "old_tax": 132600,
+      "new_taxable": 1125000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1100000,
+       "total_tax": 145600
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 72800
+      }
+     }
+    },
+    {
+     "id": "2025-26-115",
+     "category": "random",
+     "expected": {
+      "old_taxable": 1209730,
+      "old_tax": 169440,
+      "new_taxable": 1367000,
+      "new_tax": 88450,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1133090,
+       "total_tax": 178550
+      },
+      "new": {
+       "taxable_income": 1367000,
+       "total_tax": 113360
+      }
+     }
+    },
+    {
+     "id": "2025-26-082",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1300000,
+       "total_tax": 218400
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 132600
+      }
+     }
+    },
+    {
+     "id": "2025-26-094",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1325000,
+      "new_tax": 81900,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1315000,
+       "total_tax": 222040
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 109200
+      }
+     }
+    },
+    {
+     "id": "2025-26-078",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 810000,
+      "old_tax": 74880,
+      "new_taxable": 825000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 810000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 39000
+      }
+     }
+    },
+    {
+     "id": "2025-26-102",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1010000,
+      "old_tax": 120120,
+      "new_taxable": 1125000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 900000,
+       "total_tax": 93600
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 75400
+      }
+     }
+    },
+    {
+     "id": "2025-26-116",
+     "category": "random",
+     "expected": {
+      "old_taxable": 8740000,
+      "old_tax": 2785070,
+      "new_taxable": 8775000,
+      "new_tax": 2531100,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 8740000,
+       "total_tax": 3496320
+      },
+      "new": {
+       "taxable_income": 8775000,
+       "total_tax": 3433350
+      }
+     }
+    },
+    {
+     "id": "2025-26-083",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1299990,
+       "total_tax": 213200
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 137800
+      }
+     }
+    },
+    {
+     "id": "2025-26-095",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1275000,
+      "old_tax": 202800,
+      "new_taxable": 1325000,
+      "new_tax": 81900,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1325000,
+       "total_tax": 218400
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 104000
+      }
+     }
+    },
+    {
+     "id": "2025-26-079",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 810000,
+      "old_tax": 74880,
+      "new_taxable": 825000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 815000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 37700
+      }
+     }
+    },
+    {
+     "id": "2025-26-003",
+     "category": "edge-new",
+     "expected": {
+      "old_taxable": 425010,
+      "old_tax": 0,
+      "new_taxable": 400010,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 425000,
+       "total_tax": 0
+      },
+      "new": {
+       "taxable_income": 400000,
+       "total_tax": 0
+      }
+     }
+    },
+    {
+     "id": "2025-26-103",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1200000,
+      "old_tax": 179400,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1250000,
+       "total_tax": 203840
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 127400
+      }
+     }
+    },
+    {
+     "id": "2025-26-117",
+     "category": "random",
+     "expected": {
+      "old_taxable": 46840,
+      "old_tax": 0,
+      "new_taxable": 451000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 36000,
+       "total_tax": 0
+      },
+      "new": {
+       "taxable_income": 451000,
+       "total_tax": 2550
+      }
+     }
+    },
+    {
+     "id": "2025-26-084",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1300000,
+      "old_tax": 210600,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1300000,
+       "total_tax": 210600
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 135200
+      }
+     }
+    },
+    {
+     "id": "2025-26-096",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1275000,
+      "old_tax": 202800,
+      "new_taxable": 1325000,
+      "new_tax": 81900,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1285000,
+       "total_tax": 210600
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 114400
+      }
+     }
+    },
+    {
+     "id": "2025-26-080",
+     "category": "edge-age",
+     "expected": {
+      "old_taxable": 810000,
+      "old_tax": 64480,
+      "new_taxable": 825000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 810000,
+       "total_tax": 77220
+      },
+      "new": {
+       "taxable_income": 825000,
+       "total_tax": 21840
+      }
+     }
+    },
+    {
+     "id": "2025-26-104",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1150000,
+      "old_tax": 163800,
+      "new_taxable": 1125000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1150000,
+       "total_tax": 171600
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 75400
+      }
+     }
+    },
+    {
+     "id": "2025-26-118",
+     "category": "random",
+     "expected": {
+      "old_taxable": 39030000,
+      "old_tax": 14974700,
+      "new_taxable": 39075000,
+      "new_tax": 14693250,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 38880000,
+       "total_tax": 13917600
+      },
+      "new": {
+       "taxable_income": 39075000,
+       "total_tax": 13247400
+      }
+     }
+    },
+    {
+     "id": "2025-26-085",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1400000,
+      "old_tax": 241800,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1450010,
+       "total_tax": 249610
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 130000
+      }
+     }
+    },
+    {
+     "id": "2025-26-097",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1250000,
+      "old_tax": 192400,
+      "new_taxable": 1325000,
+      "new_tax": 81900,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1250000,
+       "total_tax": 202800
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 109200
+      }
+     }
+    },
+    {
+     "id": "2025-26-005",
+     "category": "edge-new",
+     "expected": {
+      "old_taxable": 824990,
+      "old_tax": 80600,
+      "new_taxable": 799990,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 824990,
+       "total_tax": 81630
+      },
+      "new": {
+       "taxable_income": 799990,
+       "total_tax": 45750
+      }
+     }
+    },
+    {
+     "id": "2025-26-105",
+     "category": "hra",
+     "expected": {
+      "old_taxable": 1150000,
+      "old_tax": 163800,
+      "new_taxable": 1125000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1150000,
+       "total_tax": 174200
+      },
+      "new": {
+       "taxable_income": 1125000,
+       "total_tax": 37960
+      }
+     }
+    },
+    {
+     "id": "2025-26-119",
+     "category": "random",
+     "expected": {
+      "old_taxable": 530000,
+      "old_tax": 19240,
+      "new_taxable": 930000,
+      "new_tax": 0,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 602500,
+       "total_tax": 34320
+      },
+      "new": {
+       "taxable_income": 930000,
+       "total_tax": 31200
+      }
+     }
+    },
+    {
+     "id": "2025-26-086",
+     "category": "cap",
+     "expected": {
+      "old_taxable": 1400000,
+      "old_tax": 241800,
+      "new_taxable": 1425000,
+      "new_tax": 97500,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1450000,
+       "total_tax": 249600
+      },
+      "new": {
+       "taxable_income": 1425000,
+       "total_tax": 137800
+      }
+     }
+    },
+    {
+     "id": "2025-26-098",
+     "category": "cap-80d",
+     "expected": {
+      "old_taxable": 1290000,
+      "old_tax": 204880,
+      "new_taxable": 1325000,
+      "new_tax": 81900,
+      "recommended": "new"
+     },
+     "got": {
+      "old": {
+       "taxable_income": 1265000,
+       "total_tax": 204360
+      },
+      "new": {
+       "taxable_income": 1325000,
+       "total_tax": 105040
+      }
+     }
+    }
+   ],
+   "unparseable": 0,
+   "determinism": [
+    {
+     "id": "2025-26-081",
+     "runs": 10,
+     "distinct": 8,
+     "correct_runs": 0
+    },
+    {
+     "id": "2025-26-093",
+     "runs": 10,
+     "distinct": 7,
+     "correct_runs": 0
+    },
+    {
+     "id": "2025-26-114",
+     "runs": 10,
+     "distinct": 10,
+     "correct_runs": 0
+    }
+   ],
+   "latency_s_p50": 2.3895,
+   "latency_s_p95": 2.868,
+   "cost_per_1000_usd": 2.661305,
+   "tokens_note": "list-price estimate; actual spend on free tier is $0"
+  },
+  "compiled_raw": {
+   "n": 210,
+   "exact": 208,
+   "traced": 22,
+   "cited": 210,
+   "wrong_ids": [
+    "2025-26-197",
+    "2025-26-198"
+   ],
+   "crashes": 0,
+   "deterministic": "yes (3 inputs x 10)",
+   "latency_ms_p50": 0.04444999922270654,
+   "latency_ms_p95": 0.09110000064538326,
+   "cost_per_1000_usd": 0.0
+  },
+  "compiled": {
+   "n": 210,
+   "exact": 210,
+   "traced": 22,
+   "cited": 210,
+   "wrong_ids": [],
+   "crashes": 0,
+   "deterministic": "yes (3 inputs x 10)",
+   "latency_ms_p50": 0.04780000017490238,
+   "latency_ms_p95": 0.08150000030582305,
+   "cost_per_1000_usd": 0.0
+  }
+ },
+ "task5_stale_llm": {
+  "n": 20,
+  "not_recorded": 0,
+  "exact": 5,
+  "traced": 8,
+  "cited": 20,
+  "wrong": [
+   {
+    "id": "2025-26-081",
+    "category": "cap",
+    "expected": {
+     "old_taxable": 1300000,
+     "old_tax": 210600,
+     "new_taxable": 1425000,
+     "new_tax": 97500,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1150000,
+      "total_tax": 174200
+     },
+     "new": {
+      "taxable_income": 1425000,
+      "total_tax": 137800
+     }
+    }
+   },
+   {
+    "id": "2025-26-093",
+    "category": "cap-80d",
+    "expected": {
+     "old_taxable": 1300000,
+     "old_tax": 210600,
+     "new_taxable": 1325000,
+     "new_tax": 81900,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1325000,
+      "total_tax": 218400
+     },
+     "new": {
+      "taxable_income": 1325000,
+      "total_tax": 124800
+     }
+    }
+   },
+   {
+    "id": "2025-26-114",
+    "category": "combo",
+    "expected": {
+     "old_taxable": 1595000,
+     "old_tax": 302640,
+     "new_taxable": 2425000,
+     "new_tax": 319800,
+     "recommended": "old"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1725000,
+      "total_tax": 328380
+     },
+     "new": {
+      "taxable_income": 2425000,
+      "total_tax": 473200
+     }
+    }
+   },
+   {
+    "id": "2025-26-077",
+    "category": "edge-age",
+    "expected": {
+     "old_taxable": 825000,
+     "old_tax": 80600,
+     "new_taxable": 825000,
+     "new_tax": 0,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 810000,
+      "total_tax": 78000
+     },
+     "new": {
+      "taxable_income": 825000,
+      "total_tax": 36400
+     }
+    }
+   },
+   {
+    "id": "2025-26-111",
+    "category": "floor",
+    "expected": {
+     "old_taxable": 0,
+     "old_tax": 0,
+     "new_taxable": 225000,
+     "new_tax": 0,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 50000,
+      "total_tax": 0
+     },
+     "new": {
+      "taxable_income": 225000,
+      "total_tax": 0
+     }
+    }
+   },
+   {
+    "id": "2025-26-101",
+    "category": "hra",
+    "expected": {
+     "old_taxable": 1050000,
+     "old_tax": 132600,
+     "new_taxable": 1125000,
+     "new_tax": 0,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1150000,
+      "total_tax": 179400
+     },
+     "new": {
+      "taxable_income": 1125000,
+      "total_tax": 62400
+     }
+    }
+   },
+   {
+    "id": "2025-26-115",
+    "category": "random",
+    "expected": {
+     "old_taxable": 1209730,
+     "old_tax": 169440,
+     "new_taxable": 1367000,
+     "new_tax": 88450,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1175780,
+      "total_tax": 178550
+     },
+     "new": {
+      "taxable_income": 1367000,
+      "total_tax": 128960
+     }
+    }
+   },
+   {
+    "id": "2025-26-082",
+    "category": "cap",
+    "expected": {
+     "old_taxable": 1300000,
+     "old_tax": 210600,
+     "new_taxable": 1425000,
+     "new_tax": 97500,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1300000,
+      "total_tax": 221000
+     },
+     "new": {
+      "taxable_income": 1425000,
+      "total_tax": 150800
+     }
+    }
+   },
+   {
+    "id": "2025-26-094",
+    "category": "cap-80d",
+    "expected": {
+     "old_taxable": 1300000,
+     "old_tax": 210600,
+     "new_taxable": 1325000,
+     "new_tax": 81900,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1340000,
+      "total_tax": 218400
+     },
+     "new": {
+      "taxable_income": 1325000,
+      "total_tax": 119600
+     }
+    }
+   },
+   {
+    "id": "2025-26-078",
+    "category": "edge-age",
+    "expected": {
+     "old_taxable": 810000,
+     "old_tax": 74880,
+     "new_taxable": 825000,
+     "new_tax": 0,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 810000,
+      "total_tax": 78000
+     },
+     "new": {
+      "taxable_income": 825000,
+      "total_tax": 46800
+     }
+    }
+   },
+   {
+    "id": "2025-26-102",
+    "category": "hra",
+    "expected": {
+     "old_taxable": 1010000,
+     "old_tax": 120120,
+     "new_taxable": 1125000,
+     "new_tax": 0,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 950000,
+      "total_tax": 103220
+     },
+     "new": {
+      "taxable_income": 1125000,
+      "total_tax": 67600
+     }
+    }
+   },
+   {
+    "id": "2025-26-116",
+    "category": "random",
+    "expected": {
+     "old_taxable": 8740000,
+     "old_tax": 2785070,
+     "new_taxable": 8775000,
+     "new_tax": 2531100,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 8725000,
+      "total_tax": 3494400
+     },
+     "new": {
+      "taxable_income": 8775000,
+      "total_tax": 3137250
+     }
+    }
+   },
+   {
+    "id": "2025-26-083",
+    "category": "cap",
+    "expected": {
+     "old_taxable": 1300000,
+     "old_tax": 210600,
+     "new_taxable": 1425000,
+     "new_tax": 97500,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1350000,
+      "total_tax": 221260
+     },
+     "new": {
+      "taxable_income": 1425000,
+      "total_tax": 135200
+     }
+    }
+   },
+   {
+    "id": "2025-26-095",
+    "category": "cap-80d",
+    "expected": {
+     "old_taxable": 1275000,
+     "old_tax": 202800,
+     "new_taxable": 1325000,
+     "new_tax": 81900,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 1325000,
+      "total_tax": 221000
+     },
+     "new": {
+      "taxable_income": 1325000,
+      "total_tax": 119600
+     }
+    }
+   },
+   {
+    "id": "2025-26-079",
+    "category": "edge-age",
+    "expected": {
+     "old_taxable": 810000,
+     "old_tax": 74880,
+     "new_taxable": 825000,
+     "new_tax": 0,
+     "recommended": "new"
+    },
+    "got": {
+     "old": {
+      "taxable_income": 810000,
+      "total_tax": 77220
+     },
+     "new": {
+      "taxable_income": 825000,
+      "total_tax": 36400
+     }
+    }
+   }
+  ],
+  "unparseable": 0,
+  "determinism": [
+   {
+    "id": "2025-26-081",
+    "runs": 10,
+    "distinct": 8,
+    "correct_runs": 0
+   },
+   {
+    "id": "2025-26-093",
+    "runs": 10,
+    "distinct": 5,
+    "correct_runs": 0
+   },
+   {
+    "id": "2025-26-114",
+    "runs": 10,
+    "distinct": 9,
+    "correct_runs": 0
+   }
+  ],
+  "latency_s_p50": 2.2809999999999997,
+  "latency_s_p95": 3.006,
+  "cost_per_1000_usd": 2.653545,
+  "tokens_note": "list-price estimate; actual spend on free tier is $0"
+ },
+ "parser": {
+  "variants": {
+   "regex + rules": {
+    "n": 50,
+    "action_acc": 35,
+    "full_acc": 18,
+    "guessed_instead_of_asking": 4
+   },
+   "LLM only": {
+    "n": 50,
+    "action_acc": 46,
+    "full_acc": 40,
+    "guessed_instead_of_asking": 3
+   },
+   "LLM extract + rules decide (hybrid)": {
+    "n": 50,
+    "action_acc": 46,
+    "full_acc": 46,
+    "guessed_instead_of_asking": 3
+   }
+  },
+  "not_recorded": 0,
+  "failures_hybrid": [
+   {
+    "id": "d06",
+    "style": "contradictory",
+    "expected": {
+     "action": "clarify",
+     "ask": [
+      "gross_salary"
+     ]
+    },
+    "got": {
+     "action": "compute",
+     "ask": [],
+     "inp": {
+      "fy": "2024-25",
+      "age": 30,
+      "gross_salary": 960000,
+      "basic_da": 384000,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "sec80c": 0,
+      "sec80ccd_1b": 0,
+      "sec80d_self": 0,
+      "sec80d_parents": 0,
+      "parents_senior": false,
+      "home_loan_interest": 0
+     }
+    }
+   },
+   {
+    "id": "d44",
+    "style": "contradictory",
+    "expected": {
+     "action": "clarify",
+     "ask": [
+      "gross_salary"
+     ]
+    },
+    "got": {
+     "action": "compute",
+     "ask": [],
+     "inp": {
+      "fy": "2024-25",
+      "age": 36,
+      "gross_salary": 900000,
+      "basic_da": 360000,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "sec80c": 0,
+      "sec80ccd_1b": 0,
+      "sec80d_self": 0,
+      "sec80d_parents": 0,
+      "parents_senior": false,
+      "home_loan_interest": 0
+     }
+    }
+   },
+   {
+    "id": "d45",
+    "style": "ambiguous",
+    "expected": {
+     "action": "clarify",
+     "ask": [
+      "age"
+     ]
+    },
+    "got": {
+     "action": "compute",
+     "ask": [],
+     "inp": {
+      "fy": "2024-25",
+      "age": 65,
+      "gross_salary": 1400000,
+      "basic_da": 560000,
+      "hra_received": 0,
+      "rent_paid": 0,
+      "metro": false,
+      "sec80c": 0,
+      "sec80ccd_1b": 0,
+      "sec80d_self": 0,
+      "sec80d_parents": 0,
+      "parents_senior": false,
+      "home_loan_interest": 0
+     }
+    }
+   },
+   {
+    "id": "d50",
+    "style": "hinglish",
+    "expected": {
+     "action": "compute",
+     "fields": {
+      "age_band": "60_to_79",
+      "gross_salary": 850000,
+      "sec80c": 0,
+      "sec80ccd_1b": 0,
+      "sec80d_self": 30000,
+      "sec80d_parents": 0,
+      "home_loan_interest": 0
+     }
+    },
+    "got": {
+     "action": "clarify",
+     "ask": [
+      "age"
+     ],
+     "inp": null
+    }
+   }
+  ],
+  "determinism": [
+   {
+    "id": "d01",
+    "runs": 10,
+    "distinct": 1
+   },
+   {
+    "id": "d02",
+    "runs": 10,
+    "distinct": 1
+   },
+   {
+    "id": "d03",
+    "runs": 10,
+    "distinct": 1
+   }
+  ],
+  "latency_s_p50": 1.0485,
+  "cost_per_1000_usd": 0.7791300000000001
+ }
+}

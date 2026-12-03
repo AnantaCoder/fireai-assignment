@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.096,
+ "input_tokens": 2557,
+ "output_tokens": 721,
+ "prompt_sha": "f1304e6f3ae88dc63cfa0b9a",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 810000,\n  \"total_tax\": 78000,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Deduction for Health Insurance (80D)\",\n    \"amount\": -40000,\n    \"clause\": \"[S80D]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 810000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 75000,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 3000,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 78000,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 825000,\n  \"total_tax\": 46800,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 900000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 825000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Income Tax on Slab\",\n    \"amount\": 45000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 1800,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 46800,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime yields a lower total tax liability (Rs. 46,800) compared to the old regime (Rs. 78,000) primarily due to a higher standard deduction (Rs. 75,000 vs Rs. 50,000) and more favorable tax slabs, despite disallowing the Rs. 40,000 Sec 80D deduction.\"\n}"
+}

@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 0.871,
+ "input_tokens": 747,
+ "output_tokens": 177,
+ "prompt_sha": "e56b294788877a647dd1a860",
+ "text": "{\"fy\": null, \"age\": 30, \"age_category\": null, \"salary\": {\"amount\": null, \"per\": null, \"kind\": null}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": null, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": null, \"sec80d_parents\": null, \"parents_senior\": null, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [], \"contradictions\": [], \"llm_question\": \"What is your annual salary and do you have any deductions like 80C, HRA, or home loan interest?\"}"
+}

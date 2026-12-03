@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.27,
+ "input_tokens": 764,
+ "output_tokens": 289,
+ "prompt_sha": "6d6d807115b4d54b8925fc7b",
+ "text": "{\n  \"fy\": null,\n  \"age\": 33,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 2500000,\n    \"per\": \"year\",\n    \"kind\": \"gross\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": {\n    \"amount\": 1000000,\n    \"per\": \"year\"\n  },\n  \"hra_received\": {\n    \"amount\": 400000,\n    \"per\": \"year\"\n  },\n  \"rent_paid\": {\n    \"amount\": 40000,\n    \"per\": \"month\"\n  },\n  \"cities\": [\n    \"Gurgaon\"\n  ],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": null\n}"
+}

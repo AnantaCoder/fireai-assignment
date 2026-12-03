@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.214,
+ "input_tokens": 3021,
+ "output_tokens": 251,
+ "prompt_sha": "f0213af45e448d59f6bb09cd",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOB has a null rate of 1.0 (100%) for location_type, indicating an unusually high share of nulls.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"closed_date\",\n      \"reason\": \"DHS has a null rate of 0.61 (61%) for closed_date, indicating an unusually high share of nulls.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOT has a null rate of 0.63 (63%) for location_type, indicating an unusually high share of nulls.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"closed_date\",\n      \"reason\": \"EDC has a null rate of 0.54 (54%) for closed_date, indicating an unusually high share of nulls.\"\n    }\n  ]\n}"
+}

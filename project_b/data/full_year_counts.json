@@ -1,0 +1,13 @@
+{
+ "total rows": 3224723,
+ "closed_date before created_date": 4313,
+ "closed_date equals created_date (zero duration)": 62611,
+ "closed_date missing": 61845,
+ "status Closed but no closed_date": 20251,
+ "closed_date set but status not Closed": 6875,
+ "closed_date after 2024-12-31": 26986,
+ "incident_zip missing": 38520,
+ "latitude/longitude missing": 48579,
+ "borough Unspecified": 5994,
+ "created exactly at midnight (time lost)": 2439
+}

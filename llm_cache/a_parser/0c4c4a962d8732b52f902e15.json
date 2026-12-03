@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.046,
+ "input_tokens": 766,
+ "output_tokens": 284,
+ "prompt_sha": "0c4c4a962d8732b52f902e15",
+ "text": "{\n  \"fy\": null,\n  \"age\": 25,\n  \"age_category\": null,\n  \"salary\": {\n    \"amount\": 65000,\n    \"per\": \"month\",\n    \"kind\": \"unspecified\"\n  },\n  \"annual_bonus\": null,\n  \"basic_da\": {\n    \"amount\": 26000,\n    \"per\": \"month\"\n  },\n  \"hra_received\": {\n    \"amount\": 15000,\n    \"per\": \"month\"\n  },\n  \"rent_paid\": {\n    \"amount\": 12000,\n    \"per\": \"month\"\n  },\n  \"cities\": [\n    \"Pune\"\n  ],\n  \"sec80c\": null,\n  \"sec80ccd_1b\": null,\n  \"sec80d_self\": null,\n  \"sec80d_parents\": null,\n  \"parents_senior\": null,\n  \"home_loan_interest\": null,\n  \"home_loan_property\": null,\n  \"other_income\": [],\n  \"contradictions\": [],\n  \"llm_question\": null\n}"
+}

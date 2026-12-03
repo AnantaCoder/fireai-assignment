@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.327,
+ "input_tokens": 2578,
+ "output_tokens": 696,
+ "prompt_sha": "d25825968a26f7f278348d81",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 249990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 299990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 249990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 0,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Section 87A\",\n    \"amount\": 0,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 224990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 299990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 224990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 0,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Section 87A\",\n    \"amount\": 0,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Under both the old and new regimes, the total taxable income falls below the basic exemption limit (Rs 2,50,000 for old regime and Rs 4,00,000 for new regime), resulting in a tax liability of Rs 0. The new regime is recommended as the default regime.\"\n}"
+}

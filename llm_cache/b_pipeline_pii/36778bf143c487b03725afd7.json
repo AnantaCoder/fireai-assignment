@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.137,
+ "input_tokens": 643,
+ "output_tokens": 255,
+ "prompt_sha": "36778bf143c487b03725afd7",
+ "text": "[\n  {\"row\": 190, \"personal_data\": true, \"evidence\": \"Olga Gonzalez\"},\n  {\"row\": 555, \"personal_data\": true, \"evidence\": \"Luis Khan\"},\n  {\"row\": 588, \"personal_data\": true, \"evidence\": \"Priya Chen\"},\n  {\"row\": 655, \"personal_data\": true, \"evidence\": \"Grace Rodriguez\"},\n  {\"row\": 741, \"personal_data\": true, \"evidence\": \"Fatima Diaz\"},\n  {\"row\": 839, \"personal_data\": true, \"evidence\": \"Priya O'Brien\"},\n  {\"row\": 930, \"personal_data\": true, \"evidence\": \"Maria O'Brien\"},\n  {\"row\": 1178, \"personal_data\": true, \"evidence\": \"Aisha Kim\"},\n  {\"row\": 1629, \"personal_data\": true, \"evidence\": \"Carlos Gonzalez\"},\n  {\"row\": 1837, \"personal_data\": true, \"evidence\": \"Wei Rodriguez\"}\n]"
+}

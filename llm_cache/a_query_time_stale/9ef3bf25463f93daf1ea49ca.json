@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.129,
+ "input_tokens": 2553,
+ "output_tokens": 718,
+ "prompt_sha": "9ef3bf25463f93daf1ea49ca",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 424990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 474990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 424990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 8750,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -8750,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 399990,\n  \"total_tax\": 0,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 474990,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 399990,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Total Income\",\n    \"amount\": 4999.5,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Sec 87A\",\n    \"amount\": -4999.5,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 0,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 0,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"Both regimes result in zero final tax liability due to Section 87A rebate for taxable incomes below Rs 5,00,000 (old regime) and Rs 7,00,000 (new regime). The new regime is recommended as the default regime providing a higher standard deduction of Rs 75,000.\"\n}"
+}

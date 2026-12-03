@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.423,
+ "input_tokens": 2558,
+ "output_tokens": 733,
+ "prompt_sha": "a5d3a9b557a5b07e89fd06aa",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 1450000,\n  \"total_tax\": 243360,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Sec 80CCD(1B) Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S80CCD-1B]\"\n   },\n   {\n    \"label\": \"Total Income (Taxable Income)\",\n    \"amount\": 1450000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slabs\",\n    \"amount\": 232500,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 9300,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 243360,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1425000,\n  \"total_tax\": 182000,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1500000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Total Income (Taxable Income)\",\n    \"amount\": 1425000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Tax on Slabs\",\n    \"amount\": 175000,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Health and Education Cess (4%)\",\n    \"amount\": 7000,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 182000,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime is recommended because it yields a lower total tax liability (Rs 1,82,000) compared to the old regime (Rs 2,43,360). Under the new regime, the standard deduction is higher at Rs 75,000, offsetting the lack of Chapter VI-A deductions like Section 80CCD(1B).\"\n}"
+}

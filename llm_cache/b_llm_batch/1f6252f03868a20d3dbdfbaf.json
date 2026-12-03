@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.216,
+ "input_tokens": 3123,
+ "output_tokens": 168,
+ "prompt_sha": "1f6252f03868a20d3dbdfbaf",
+ "text": "{\n  \"problems\": [\n    {\n      \"type\": \"a\",\n      \"column\": \"status\",\n      \"reason\": \"Expected column 'status' was renamed to 'request_status' in the batch schema.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"location_type\",\n      \"reason\": \"DOB has a null rate of 1.0 (100%) for location_type, indicating an unusual null spike.\"\n    },\n    {\n      \"type\": \"g\",\n      \"column\": \"descriptor\",\n      \"reason\": \"DHS has a null rate of 0.88 (88%) for descriptor, indicating an unusual null spike.\"\n    }\n  ]\n}"
+}

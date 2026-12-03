@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.691,
+ "input_tokens": 1439,
+ "output_tokens": 656,
+ "prompt_sha": "7ca8a6cb8ea95c8d65765e1f",
+ "text": "[\n  {\"row\": 993, \"personal_data\": true, \"evidence\": \"Fatima Gonzalez\"},\n  {\"row\": 1039, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 1097, \"personal_data\": true, \"evidence\": \"Fatima Gonzalez can be reached at 347-887-3116\"},\n  {\"row\": 1146, \"personal_data\": true, \"evidence\": \"Grace Rodriguez\"},\n  {\"row\": 1175, \"personal_data\": true, \"evidence\": \"fatima.gonzalez91@aol.com\"},\n  {\"row\": 1216, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 1366, \"personal_data\": true, \"evidence\": \"Luis Smith (347-858-6844)\"},\n  {\"row\": 1389, \"personal_data\": true, \"evidence\": \"Aisha Ivanova (212-581-4286)\"},\n  {\"row\": 1395, \"personal_data\": true, \"evidence\": \"Olga Diaz (347-831-9959)\"},\n  {\"row\": 1453, \"personal_data\": true, \"evidence\": \"Wei Smith\"},\n  {\"row\": 1479, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 1490, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 1532, \"personal_data\": true, \"evidence\": \"David Ivanova (212-205-6524)\"},\n  {\"row\": 1544, \"personal_data\": true, \"evidence\": \"Grace Kim (718-486-5989)\"},\n  {\"row\": 1550, \"personal_data\": true, \"evidence\": \"Olga Smith (917-925-1428)\"},\n  {\"row\": 1557, \"personal_data\": true, \"evidence\": \"Fatima Ali can be reached at 917-734-4144\"},\n  {\"row\": 1581, \"personal_data\": false, \"evidence\": \"\"},\n  {\"row\": 1597, \"personal_data\": true, \"evidence\": \"Maria Rodriguez can be reached at 347-545-3371\"},\n  {\"row\": 1643, \"personal_data\": true, \"evidence\": \"David Gonzalez (347-639-1665)\"},\n  {\"row\": 1703, \"personal_data\": false, \"evidence\": \"\"}\n]"
+}

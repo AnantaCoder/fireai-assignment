@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.525,
+ "input_tokens": 1882,
+ "output_tokens": 663,
+ "prompt_sha": "5f73fa723432d1efce5cb0b6",
+ "text": "[\n  {\n    \"row\": 63099,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 64160,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 64369,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 64520,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 64897,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 64928,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 65096,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 65109,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 67766,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 67789,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 67794,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 67884,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 68965,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 69579,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 69765,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 69939,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 70662,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 70666,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 72111,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  },\n  {\n    \"row\": 73150,\n    \"personal_data\": false,\n    \"evidence\": \"\"\n  }\n]"
+}

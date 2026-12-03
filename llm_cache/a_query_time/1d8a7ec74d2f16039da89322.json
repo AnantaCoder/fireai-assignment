@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 2.454,
+ "input_tokens": 2594,
+ "output_tokens": 717,
+ "prompt_sha": "1d8a7ec74d2f16039da89322",
+ "text": "{\n \"old\": {\n  \"taxable_income\": 900000,\n  \"total_tax\": 93600,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1200000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"HRA Exemption\",\n    \"amount\": -240000,\n    \"clause\": \"[S10-13A]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -50000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 900000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Slab Tax\",\n    \"amount\": 90000,\n    \"clause\": \"[OLD-SLAB]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 3600,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 93600,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"new\": {\n  \"taxable_income\": 1125000,\n  \"total_tax\": 75400,\n  \"lines\": [\n   {\n    \"label\": \"Gross Salary\",\n    \"amount\": 1200000,\n    \"clause\": \"[S17]\"\n   },\n   {\n    \"label\": \"Standard Deduction\",\n    \"amount\": -75000,\n    \"clause\": \"[S16-ia]\"\n   },\n   {\n    \"label\": \"Taxable Income\",\n    \"amount\": 1125000,\n    \"clause\": \"[S288A]\"\n   },\n   {\n    \"label\": \"Slab Tax\",\n    \"amount\": 72500,\n    \"clause\": \"[NEW-115BAC]\"\n   },\n   {\n    \"label\": \"Rebate under Section 87A\",\n    \"amount\": 0,\n    \"clause\": \"[S87A]\"\n   },\n   {\n    \"label\": \"Health and Education Cess\",\n    \"amount\": 2900,\n    \"clause\": \"[CESS]\"\n   },\n   {\n    \"label\": \"Final Tax Payable\",\n    \"amount\": 75400,\n    \"clause\": \"[S288B]\"\n   }\n  ]\n },\n \"recommended\": \"new\",\n \"explanation\": \"The new regime results in a total tax of Rs 75,400, whereas the old regime results in a total tax of Rs 93,600. Therefore, the new regime is recommended as it yields a lower tax liability.\"\n}"
+}

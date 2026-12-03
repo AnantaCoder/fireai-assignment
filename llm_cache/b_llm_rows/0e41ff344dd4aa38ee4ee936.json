@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.333,
+ "input_tokens": 5395,
+ "output_tokens": 139,
+ "prompt_sha": "0e41ff344dd4aa38ee4ee936",
+ "text": "[\n  {\n    \"row\": 1375,\n    \"problems\": [\n      \"f\"\n    ],\n    \"reason\": \"near-duplicate of row 195 (same request for 1982 LEXINGTON AVENUE with a slightly different time and different unique_key)\"\n  },\n  {\n    \"row\": 130,\n    \"problems\": [\n      \"f\"\n    ],\n    \"reason\": \"near-duplicate of row 410 (same request for 525 WEST END AVENUE with a slightly different time and different unique_key)\"\n  }\n]"
+}

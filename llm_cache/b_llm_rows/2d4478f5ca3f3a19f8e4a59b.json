@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.055,
+ "input_tokens": 4896,
+ "output_tokens": 81,
+ "prompt_sha": "2d4478f5ca3f3a19f8e4a59b",
+ "text": "{\n  \"flags\": [\n    {\n      \"row\": 339,\n      \"problems\": [\n        \"d\"\n      ],\n      \"reason\": \"latitude and longitude appear to be swapped: latitude is -73.87 (negative longitude range for NYC) and longitude is 40.68.\"\n    }\n  ]\n}"
+}

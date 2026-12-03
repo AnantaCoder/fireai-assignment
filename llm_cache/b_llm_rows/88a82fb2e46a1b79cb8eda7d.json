@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 0,
+ "latency_s": 1.386,
+ "input_tokens": 4709,
+ "output_tokens": 99,
+ "prompt_sha": "88a82fb2e46a1b79cb8eda7d",
+ "text": "[\n  {\n    \"row\": 1072,\n    \"problems\": [\n      \"k\"\n    ],\n    \"reason\": \"status is Closed, but closed_date is null\"\n  },\n  {\n    \"row\": 1073,\n    \"problems\": [\n      \"k\"\n    ],\n    \"reason\": \"status is Closed, but closed_date is null\"\n  }\n]"
+}

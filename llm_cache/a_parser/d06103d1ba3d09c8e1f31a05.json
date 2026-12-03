@@ -1,0 +1,10 @@
+{
+ "model": "gemini-2.5-flash",
+ "temperature": 0.0,
+ "repeat": 8,
+ "latency_s": 1.079,
+ "input_tokens": 759,
+ "output_tokens": 172,
+ "prompt_sha": "d06103d1ba3d09c8e1f31a05",
+ "text": "{\"fy\": null, \"age\": 45, \"age_category\": null, \"salary\": {\"amount\": 1200000, \"per\": \"year\", \"kind\": \"unspecified\"}, \"annual_bonus\": null, \"basic_da\": null, \"hra_received\": null, \"rent_paid\": {\"amount\": 0, \"per\": \"year\"}, \"cities\": [], \"sec80c\": null, \"sec80ccd_1b\": null, \"sec80d_self\": null, \"sec80d_parents\": null, \"parents_senior\": null, \"home_loan_interest\": null, \"home_loan_property\": null, \"other_income\": [], \"contradictions\": [], \"llm_question\": null}"
+}
