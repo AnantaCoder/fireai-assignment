@@ -47,7 +47,7 @@ project_a/
   parser.py                   plain language -> structured input or a clarifying question
   evaluate.py                 Task 4 measurements
   TASK5_LOG.md                law-change log
-  tests/                      oracle, hand-worked cases, 210 + 174 frozen cases, 50 descriptions,
+  tests/                      oracle, hand-worked cases, 246 + 210 frozen cases, 50 descriptions,
                               official-calculator checks
 project_b/
   download.py                 seeded 219k-row sample of 2023 (committed as data/sample_2023.csv.gz)

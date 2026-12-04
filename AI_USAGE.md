@@ -11,7 +11,7 @@
 ## Where the AI was wrong, and how it was caught
 
 **1. Gemini's compiled tax rules had five silent defects (Project A, implementation c).**
-The generated module ran without errors and produced plausible numbers, but was rupee-exact on only 171 of 210 cases.
+The generated module ran without errors and produced plausible numbers, but was rupee-exact on only 171 of 210 cases (the suite at the time; 183/246 on today's extended suite).
 The worst: `HP_LOSS_SET_OFF_CAP = 2_000_000`, a home-loan cap of Rs 20 lakh instead of Rs 2 lakh, and a
 surcharge "marginal relief" that used an invented `threshold * 1.15` range. **Caught by** the frozen test suite
 (expected values from an independent oracle, anchored by hand-worked cases and the official calculator): failures
