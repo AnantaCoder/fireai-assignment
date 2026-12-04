@@ -9,7 +9,9 @@ around every slab, rebate, marginal-relief break-even and surcharge threshold, i
 every deduction cap at cap−1 / cap / cap+1; every HRA limb; points across each surcharge relief zone; plus seeded
 realistic profiles. Expected values come from an **independent oracle** (`tests/oracle.py`: plain if/else, no YAML,
 no shared code with any implementation), which is itself anchored by 12 hand-worked derivations
-(`tests/golden_cases.py`) and the official Income Tax Department calculator (`tests/official_calculator_checks.csv`).
+(`tests/golden_cases.py`) and the official Income Tax Department calculator (`tests/official_calculator_checks.csv`:
+30 profiles from Rs 3 lakh to Rs 2 crore across all three age bands, entered by hand; all 30 match on both regimes,
+compared after rounding to the nearest Rs 10 as Sec 288B requires).
 50 plain-language descriptions (`tests/descriptions.json`) cover English, Hinglish, terse, CTC/in-hand, incomplete,
 contradictory and out-of-scope inputs.
 

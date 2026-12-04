@@ -1,4 +1,4 @@
-pandas>=2.0
+pandas>=2.0,<3.0      # pandas 3 changed text dtypes; results were produced on 2.3.3
 numpy>=1.26
 PyYAML>=6.0
 google-genai>=1.0
